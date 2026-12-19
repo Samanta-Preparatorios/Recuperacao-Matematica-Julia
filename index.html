@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<meta name="description" content="Revisão interativa de Matemática do 9º ano: plano cartesiano, perímetro, área e volume de sólidos geométricos.">
+<title>Revisão de Matemática | Curso Preparatório Professora Samanta</title>
+<style>
+:root{--black:#111;--black2:#202020;--orange:#f58220;--orange2:#ff9a3d;--paper:#fff;--bg:#f5f5f5;--ink:#202124;--muted:#62666b;--line:#e5e5e5;--soft:#fff5ec;--green:#16784a;--red:#b42318;--blue:#245b9e;--radius:18px;--shadow:0 8px 26px rgba(18,18,18,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.58;font-size:16px}a{color:inherit}button,input{font:inherit}button{cursor:pointer}img{max-width:100%;display:block}
+.site-header{background:var(--black);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 3px 15px rgba(0,0,0,.17)}.head-inner{max-width:1160px;margin:auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:16px;min-width:0}.brand img{width:175px;height:auto;object-fit:contain}.brand-copy{border-left:1px solid #444;padding-left:15px;min-width:0}.brand-copy strong{display:block;font-size:14px;letter-spacing:.02em}.brand-copy span{display:block;color:#c9c9c9;font-size:12px}.header-tag{white-space:nowrap;color:#ffb16e;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.nav-wrap{border-top:1px solid #333}.nav{max-width:1160px;margin:auto;padding:0 16px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#777 transparent}.nav a{padding:11px 13px;white-space:nowrap;text-decoration:none;color:#eee;font-size:13px;font-weight:650;border-bottom:3px solid transparent}.nav a:hover,.nav a:focus-visible{color:#ffb16e;border-color:var(--orange);outline:none}
+.container{max-width:1100px;margin:0 auto;padding:24px 20px 64px}.hero{background:linear-gradient(120deg,#121212 0%,#292929 70%,#3a2516 100%);color:white;border-radius:24px;padding:34px 34px 30px;display:grid;grid-template-columns:1.5fr .8fr;gap:26px;align-items:center;box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:260px;height:260px;border:34px solid rgba(245,130,32,.16);border-radius:50%;right:-78px;top:-112px}.eyebrow{color:#ffb16e;text-transform:uppercase;font-weight:800;font-size:12px;letter-spacing:.14em}.hero h1{font-size:clamp(27px,4vw,42px);line-height:1.1;margin:10px 0 14px;letter-spacing:-.035em;max-width:700px}.hero p{margin:0;color:#dfdfdf;max-width:680px}.hero-meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.chip{display:inline-flex;align-items:center;gap:7px;padding:7px 11px;background:#333;color:#f6f6f6;border:1px solid #4b4b4b;border-radius:999px;font-size:12px;font-weight:700}.hero-side{position:relative;z-index:1;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:20px}.hero-side strong{color:#ffb16e;display:block;font-size:12px;text-transform:uppercase;letter-spacing:.1em}.hero-side .big{font-size:42px;font-weight:850;line-height:1.05;margin:9px 0 4px}.hero-side small{color:#dedede}.hero-side ul{margin:14px 0 0;padding-left:18px;color:#eee;font-size:13px}
+.notice{margin:18px 0 28px;padding:14px 17px;border-left:4px solid var(--orange);background:#fff;border-radius:0 12px 12px 0;color:#4b4b4b;font-size:14px}.section{margin-top:34px}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin:0 0 16px}.section-head h2{font-size:clamp(23px,3vw,30px);letter-spacing:-.025em;line-height:1.2;margin:0}.section-head p{margin:6px 0 0;color:var(--muted);font-size:14px;max-width:720px}.section-number{color:var(--orange);font-size:12px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:21px;box-shadow:var(--shadow);min-width:0}.card h3{margin:0 0 10px;font-size:18px;line-height:1.3}.card p{margin:9px 0}.muted{color:var(--muted)}.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.map-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;position:relative}.map-card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--orange);border-radius:15px;padding:16px;min-width:0}.map-card .map-no{color:var(--orange);font-weight:900;font-size:11px;letter-spacing:.08em}.map-card strong{display:block;margin:5px 0;font-size:15px}.map-card p{font-size:13px;color:var(--muted);margin:0}.map-foot{margin-top:14px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:12px}.map-foot span{background:#fff0e2;border-radius:7px;padding:5px 8px;color:#78400e;font-weight:700}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.formula{display:inline-block;background:#fff2e7;color:#713b0c;border:1px solid #ffd4b0;border-radius:10px;padding:9px 12px;font-weight:800;letter-spacing:.01em;margin:5px 0;font-size:16px}.callout{background:#fff8f1;border:1px solid #ffe0c7;border-radius:13px;padding:13px 15px;margin:13px 0}.callout strong{color:#80450e}.steps{counter-reset:step;list-style:none;padding:0;margin:12px 0}.steps li{counter-increment:step;position:relative;padding:0 0 12px 39px;margin:0 0 10px;border-bottom:1px dashed #e8e8e8}.steps li:last-child{border:0}.steps li:before{content:counter(step);position:absolute;left:0;top:0;width:27px;height:27px;border-radius:50%;background:var(--black);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:800}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:12px 0}table{width:100%;border-collapse:collapse;min-width:450px;font-size:14px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f7f7f7;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#454545}tr:last-child td{border-bottom:0}.small{font-size:13px}.canvas-frame{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;min-width:0}.canvas-frame canvas{width:100%;height:auto;display:block;touch-action:pan-y}#pieChart{width:100%;height:auto;display:block}.canvas-caption{font-size:12px;color:var(--muted);margin:7px 3px 2px}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#555;margin-top:9px}.legend span{display:flex;align-items:center;gap:6px}.dot{display:inline-block;width:9px;height:9px;border-radius:50%}.dot.orange{background:var(--orange)}.dot.blue{background:#2d6fb4}.dot.green{background:#20936a}.dot.gray{background:#999}
+.control-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}.field{display:flex;flex-direction:column;gap:5px;font-size:12px;color:#545454;font-weight:700}.field input{width:100%;border:1px solid #ccc;border-radius:9px;padding:9px;background:#fff;color:#161616;min-width:0}.field input[type=range]{padding:0;accent-color:var(--orange)}.btn{border:0;background:var(--orange);color:#181818;border-radius:11px;padding:11px 16px;font-weight:850;box-shadow:0 3px 0 #bd5e0b;transition:transform .12s,filter .12s}.btn:hover{filter:brightness(1.05);transform:translateY(-1px)}.btn:active{transform:translateY(1px);box-shadow:0 1px 0 #bd5e0b}.btn.dark{background:#171717;color:#fff;box-shadow:0 3px 0 #000}.btn.outline{background:#fff;border:1px solid #bbb;color:#222;box-shadow:none}.btn.small-btn{padding:8px 12px;font-size:13px}.result-line{font-weight:800;color:#4b2c12;background:#fff5eb;border-radius:10px;padding:10px 12px;margin-top:10px;min-height:42px}.sim-output{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.sim-output span{background:#f5f5f5;padding:8px 10px;border-radius:9px;font-size:13px}.sim-output b{color:#a34e0a}.solid-stage{display:flex;align-items:center;justify-content:center;gap:26px;min-height:170px;background:linear-gradient(180deg,#fbfbfb,#f1f1f1);border-radius:13px;padding:20px;overflow:hidden}.cube3d{width:100px;height:100px;position:relative;transform:rotate(-30deg) skew(0deg,0deg);margin:10px 28px 0 0}.cube3d .face{position:absolute;border:2px solid #3c3c3c;background:#ffb36f}.cube3d .front{width:100px;height:100px;left:0;top:0;background:#f9a34f}.cube3d .side{width:56px;height:100px;left:100px;top:-28px;transform:skewY(-30deg);transform-origin:left;background:#d97923}.cube3d .top{width:100px;height:56px;left:28px;top:-56px;transform:skewX(-60deg);transform-origin:bottom;background:#ffd0a2}.cylinder-css{width:95px;height:125px;position:relative;background:linear-gradient(90deg,#c66b1f,#f59a45 30%,#e47d25 75%,#b85d19);border-left:2px solid #75400f;border-right:2px solid #75400f;border-radius:0;transform:perspective(500px) rotateX(0deg)}.cylinder-css:before,.cylinder-css:after{content:"";position:absolute;left:-2px;width:95px;height:28px;border:2px solid #75400f;border-radius:50%;background:#ffc07f}.cylinder-css:before{top:-13px}.cylinder-css:after{bottom:-13px;background:#d87523}.solid-label{font-size:12px;color:#555;text-align:center;margin-top:7px}
+#quiz{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow)}.quiz-top{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap}.quiz-top strong{font-size:17px}.quiz-count{font-size:13px;color:var(--muted)}.progress{height:10px;background:#eee;border-radius:999px;overflow:hidden;margin:12px 0 17px}.progress>span{height:100%;display:block;width:0;background:linear-gradient(90deg,var(--orange),#ffb36f);transition:width .2s}.quiz-tools{display:flex;gap:9px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:16px}.question-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.question{border:1px solid #e2e2e2;border-radius:14px;padding:16px;min-width:0;background:#fff;scroll-margin-top:120px}.question-head{display:flex;align-items:center;justify-content:flex-start;gap:8px;margin-bottom:9px}.q-num{font-weight:900;font-size:13px;color:#171717}.q-text{font-weight:650;font-size:14px;line-height:1.5;margin:8px 0 12px;white-space:pre-line}.options{display:grid;gap:7px}.option{display:flex;align-items:flex-start;gap:9px;padding:9px 10px;border:1px solid #e5e5e5;border-radius:10px;font-size:13px;line-height:1.4;cursor:pointer;transition:background .12s,border .12s}.option:hover{background:#fff9f3;border-color:#f0b27f}.option input{accent-color:var(--orange);margin-top:3px;flex:0 0 auto}.option.selected{border-color:var(--orange);background:#fff5ec}.question.correct{border-color:#69b98b;background:#f7fcf9}.question.incorrect{border-color:#e6a09a;background:#fffafa}.question.blank{border-style:dashed;background:#fafafa}.q-feedback{display:none;border-top:1px solid #e5e5e5;margin-top:12px;padding-top:10px;font-size:13px}.question.reviewed .q-feedback{display:block}.q-feedback strong{display:block;margin-bottom:4px}.question.correct .q-feedback strong{color:var(--green)}.question.incorrect .q-feedback strong{color:var(--red)}.question.blank .q-feedback strong{color:#686868}.quiz-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;margin-top:18px}.quiz-footnote{font-size:12px;color:var(--muted);margin:12px 0 0}.results{margin-top:24px}.results[hidden],#answerKey[hidden]{display:none}.score-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}.score-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:13px}.score-card span{display:block;color:var(--muted);font-size:12px}.score-card strong{font-size:27px;line-height:1.25}.result-charts{display:grid;grid-template-columns:.9fr 1.1fr;gap:16px}.chart-legend{display:grid;gap:7px;font-size:13px}.chart-legend div{display:flex;align-items:center;gap:8px}.chart-legend .dot{width:11px;height:11px}.bar-list{display:grid;gap:11px}.bar-row{display:grid;grid-template-columns:minmax(120px,1fr) minmax(90px,1.5fr) 65px;gap:10px;align-items:center;font-size:12px}.bar-track{background:#eee;height:10px;border-radius:99px;overflow:hidden}.bar-fill{height:100%;border-radius:99px;background:var(--orange)}.bar-fill.good{background:#21845a}.bar-fill.mid{background:#d88a24}.bar-fill.low{background:#b95045}.study-plan{display:grid;gap:11px}.plan-item{border:1px solid var(--line);border-radius:13px;padding:14px;background:#fff}.plan-item h4{margin:0 0 5px;font-size:15px}.plan-item p{font-size:13px;margin:5px 0;color:#4f4f4f}.plan-item .status{font-size:11px;color:#7c4b1b;font-weight:800;text-transform:uppercase;letter-spacing:.05em}.strengths{background:#f1faf5;border:1px solid #c7e8d6;border-radius:13px;padding:14px;margin:12px 0}.key-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.key-item{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}.key-item h4{margin:0 0 7px;font-size:14px}.key-item p{font-size:13px;margin:5px 0;color:#494949}.correct-text{color:var(--green);font-weight:800}.wrong-text{color:var(--red);font-weight:800}.footer{border-top:1px solid #ddd;margin-top:44px;padding:20px 0 0;color:#6b6b6b;font-size:12px}.footer strong{color:#292929}.footer-grid{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}:focus-visible{outline:3px solid #f58220;outline-offset:2px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.hero-side{max-width:400px}.map-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}.result-charts{grid-template-columns:1fr}.two-col{grid-template-columns:1fr}.question-grid{grid-template-columns:1fr}.head-inner{align-items:flex-start}.header-tag{display:none}}
+@media(max-width:560px){body{font-size:15px}.head-inner{padding:8px 12px;gap:8px}.brand{gap:9px}.brand img{width:112px}.brand-copy{padding-left:9px}.brand-copy strong{font-size:11px}.brand-copy span{font-size:10px}.nav{padding:0 8px}.nav a{padding:10px 10px;font-size:12px}.container{padding:16px 12px 42px}.hero{padding:23px 19px;border-radius:18px;gap:16px}.hero h1{font-size:29px}.hero p{font-size:14px}.hero-side{padding:15px}.hero-side .big{font-size:35px}.section{margin-top:27px}.section-head{align-items:flex-start;flex-direction:column;gap:5px}.section-head h2{font-size:24px}.card{padding:16px}.grid-2,.grid-3,.map-grid{grid-template-columns:1fr}.control-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.solid-stage{min-height:155px;padding:12px;gap:13px}.cube3d{transform:scale(.76) rotate(-30deg);margin:0 12px 0 -12px}.cylinder-css{transform:scale(.8)}#quiz{padding:13px;border-radius:16px}.quiz-top{align-items:flex-start}.quiz-actions .btn{flex:1 1 100%}.score-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.score-card strong{font-size:24px}.bar-row{grid-template-columns:minmax(95px,1fr) minmax(70px,1fr) 54px;gap:7px;font-size:11px}.key-grid{grid-template-columns:1fr}.question{padding:13px}.option{padding:10px 9px}.canvas-frame{padding:6px}.notice{font-size:13px}}
+@media(max-width:360px){.brand img{width:95px}.brand-copy strong{font-size:10px}.hero h1{font-size:26px}.chip{font-size:11px}.control-grid{gap:7px}.score-card{padding:10px}.score-card strong{font-size:22px}.bar-row{grid-template-columns:90px minmax(55px,1fr) 46px}}
+</style>
+
+<style>
+/* Refinamento dos sólidos e dos gráficos usados nas questões. */
+.solid-cards .solid-stage{min-height:0;padding:10px 8px;background:linear-gradient(180deg,#fff,#f7f7f7);border:1px solid #eee;}
+.solid-stage canvas{display:block;width:100%;height:auto;}
+.volume-simulation{padding:clamp(14px,2.5vw,24px);}
+.volume-sim-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px;}
+.sim-unit{min-width:0;border:1px solid #e8e8e8;border-radius:15px;background:#fcfcfc;padding:14px;}
+.sim-unit h3{font-size:17px;margin:0 0 10px;}
+.solid-model{border:1px solid #ededed;border-radius:12px;background:#fff;padding:4px;margin-bottom:13px;overflow:hidden;}
+.solid-model canvas{display:block;width:100%;height:auto;}
+.dimension-controls{display:grid;grid-template-columns:1fr;gap:9px;margin:8px 0 12px;}
+.dimension-controls.two-controls{grid-template-columns:repeat(2,minmax(0,1fr));}
+.dimension-controls .field{gap:5px;padding:0 2px;}
+.dimension-controls .field b{color:#8c470d;font-size:13px;}
+.dimension-controls input[type=range]{accent-color:var(--orange);width:100%;min-height:28px;cursor:pointer;}
+.dimension-readout{font-size:12px;color:#555;background:#f3f3f3;border-radius:9px;padding:8px 10px;line-height:1.45;}
+.question-graph-wrap{margin:12px 0 14px;background:#fff;border:1px solid #e3e3e3;border-radius:12px;padding:8px;overflow:hidden;}
+.question-coordinate-canvas{display:block;width:100%;height:auto;}
+.question-graph-caption{font-size:11px;color:#666;text-align:center;padding:5px 2px 1px;}
+@media(max-width:700px){
+ .volume-sim-grid{grid-template-columns:1fr;}
+ .dimension-controls.two-controls{grid-template-columns:1fr;}
+ .sim-unit{padding:11px;}
+ .question-graph-wrap{padding:5px;}
+}
+@media(max-width:420px){
+ .solid-stage{padding:6px 4px;}
+ .sim-unit h3{font-size:16px;}
+ .question-graph-caption{font-size:10px;}
+}
+</style>
+
+</head>
+<body>
+<header class="site-header">
+  <div class="head-inner">
+    <div class="brand">
+      <img alt="Logo oficial Professora Samanta — Cursos Preparatórios" src="data:image/webp;base64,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">
+      <div class="brand-copy"><strong>REVISÃO DE MATEMÁTICA</strong><span>9º ano · Livro 4 · Capítulos 27 e 28</span></div>
+    </div>
+    <div class="header-tag">Material de estudo e avaliação</div>
+  </div>
+  <div class="nav-wrap"><nav class="nav" aria-label="Navegação principal">
+    <a href="#inicio">Início</a><a href="#mapa">Mapa dos conteúdos</a><a href="#plano">Plano cartesiano</a><a href="#distancia">Distância</a><a href="#medio">Ponto médio</a><a href="#area">Área e perímetro</a><a href="#poligonos">Polígonos</a><a href="#volume">Volumes</a><a href="#avaliacao">Questionário</a>
+  </nav></div>
+</header>
+<main class="container">
+<section class="hero" id="inicio">
+  <div>
+    <div class="eyebrow">Curso Preparatório Professora Samanta</div>
+    <h1>Geometria no plano cartesiano e volume de sólidos</h1>
+    <p>Uma revisão guiada para compreender as fórmulas, interpretar figuras, acompanhar exemplos resolvidos e praticar com uma avaliação de 40 questões.</p>
+    <div class="hero-meta"><span class="chip">9º ano · Ensino Fundamental</span><span class="chip">Livro 4 · Cap. 27 e 28</span><span class="chip">40 questões objetivas</span></div>
+  </div>
+  <aside class="hero-side">
+    <strong>Roteiro de aprendizagem</strong><div class="big">6 temas</div><small>Da leitura do plano cartesiano ao cálculo de volumes.</small>
+    <ul><li>Estude as explicações e os exemplos.</li><li>Explore as simulações.</li><li>Responda e finalize o questionário.</li></ul>
+  </aside>
+</section>
+<div class="notice"><strong>Base da revisão:</strong> páginas fotografadas do Livro 4, capítulos 27 e 28, e avaliações anexadas. A prova fotografada identifica o conteúdo do 9º ano: perímetro e área de figuras, polígonos regulares inscritos/circunscritos e figuras geométricas no plano cartesiano. O questionário foi elaborado no mesmo nível de abordagem, com valores e situações próprios.</div>
+
+<section class="section" id="mapa">
+  <div class="section-head"><div><div class="section-number">Visão geral</div><h2>Mapa visual dos conteúdos</h2><p>Os assuntos se conectam: coordenadas permitem medir segmentos; as medidas dos lados ajudam a obter perímetros e áreas; e, na geometria espacial, as dimensões permitem calcular volumes.</p></div></div>
+  <div class="map-grid">
+    <article class="map-card"><span class="map-no">01 · LOCALIZAR</span><strong>Plano cartesiano</strong><p>Abscissa, ordenada, pares ordenados e posição de segmentos.</p></article>
+    <article class="map-card"><span class="map-no">02 · MEDIR</span><strong>Distância entre pontos</strong><p>Diferenças horizontal e vertical e teorema de Pitágoras.</p></article>
+    <article class="map-card"><span class="map-no">03 · DIVIDIR</span><strong>Ponto médio</strong><p>Média das abscissas e média das ordenadas.</p></article>
+    <article class="map-card"><span class="map-no">04 · CONTORNAR E COBRIR</span><strong>Perímetro e área</strong><p>Medidas dos lados, decomposição de figuras e escalas.</p></article>
+    <article class="map-card"><span class="map-no">05 · RELACIONAR</span><strong>Polígonos regulares</strong><p>Ângulos internos, raio, lado, apótema e área.</p></article>
+    <article class="map-card"><span class="map-no">06 · OCUPAR ESPAÇO</span><strong>Volume de sólidos</strong><p>Cubo, paralelepípedo retângulo e cilindro; unidades.</p></article>
+  </div>
+  <div class="map-foot"><span>Coordenadas</span> → <span>medidas dos lados</span> → <span>perímetro e área</span><span>Dimensões espaciais</span> → <span>volume</span></div>
+</section>
+
+<section class="section" id="plano">
+  <div class="section-head"><div><div class="section-number">01 · Localização</div><h2>Plano cartesiano e segmentos de reta</h2><p>O plano cartesiano é formado por dois eixos perpendiculares: o eixo horizontal x e o eixo vertical y. Um ponto é indicado por um par ordenado (x, y).</p></div></div>
+  <div class="two-col">
+    <div class="card">
+      <h3>Como ler um par ordenado</h3>
+      <div class="canvas-frame"><canvas id="coordCanvas" width="620" height="390" role="img" aria-label="Plano cartesiano com os pontos A e B e um segmento inclinado"></canvas><div class="canvas-caption">Exemplo ilustrativo: A(−2, 1) e B(4, 5). Primeiro localize x; depois, y.</div></div>
+      <div class="legend"><span><i class="dot orange"></i> Ponto A</span><span><i class="dot blue"></i> Ponto B</span><span><i class="dot gray"></i> Eixos</span></div>
+    </div>
+    <div class="card">
+      <h3>Posição de um segmento</h3>
+      <div class="table-wrap"><table><thead><tr><th>Comparação das coordenadas</th><th>Posição</th></tr></thead><tbody>
+      <tr><td>Mesma ordenada (y igual)</td><td>Horizontal, paralela ao eixo x.</td></tr><tr><td>Mesma abscissa (x igual)</td><td>Vertical, paralela ao eixo y.</td></tr><tr><td>Abscissas e ordenadas diferentes</td><td>Inclinado em relação aos dois eixos.</td></tr></tbody></table></div>
+      <div class="callout"><strong>Não confunda:</strong> abscissa é a coordenada x; ordenada é a coordenada y. A ordem do par não deve ser trocada.</div>
+      <p class="small muted">No capítulo 27, a representação gráfica é usada para localizar vértices e reconhecer segmentos horizontais, verticais ou inclinados.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h3>Simulação · Marque dois pontos e observe o segmento</h3>
+    <p class="small muted">Altere as coordenadas. A representação e os cálculos são atualizados na própria página.</p>
+    <div class="control-grid">
+      <label class="field">x de A<input id="ax" type="number" value="-2" min="-8" max="8" step="1"></label>
+      <label class="field">y de A<input id="ay" type="number" value="1" min="-8" max="8" step="1"></label>
+      <label class="field">x de B<input id="bx" type="number" value="4" min="-8" max="8" step="1"></label>
+      <label class="field">y de B<input id="by" type="number" value="5" min="-8" max="8" step="1"></label>
+    </div>
+    <div class="two-col">
+      <div class="canvas-frame"><canvas id="coordInteractive" width="620" height="390" role="img" aria-label="Simulação interativa do segmento AB no plano cartesiano"></canvas></div>
+      <div><div class="result-line" id="coordResult" aria-live="polite">Segmento inclinado. Comprimento: √52 ≈ 7,21 unidades. Ponto médio: (1, 3).</div><p class="small muted">Observe como a posição muda quando as coordenadas x ou y ficam iguais. O comprimento é calculado com a fórmula da distância.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="distancia">
+  <div class="section-head"><div><div class="section-number">02 · Medir segmentos</div><h2>Distância entre dois pontos</h2><p>A distância é o comprimento do segmento que liga dois pontos. O procedimento depende da posição das extremidades.</p></div></div>
+  <div class="two-col">
+    <div class="card">
+      <h3>Três situações</h3>
+      <div class="table-wrap"><table><thead><tr><th>Situação</th><th>Cálculo</th><th>Exemplo</th></tr></thead><tbody>
+      <tr><td>Mesma ordenada</td><td>d = |x₂ − x₁|</td><td>(−4, 3) e (2, 3): d = 6</td></tr>
+      <tr><td>Mesma abscissa</td><td>d = |y₂ − y₁|</td><td>(3, −5) e (3, 2): d = 7</td></tr>
+      <tr><td>Coordenadas diferentes</td><td>d = √[(x₂ − x₁)² + (y₂ − y₁)²]</td><td>(2, 1) e (5, 5): d = 5</td></tr></tbody></table></div>
+      <div class="formula">d = √[(x₂ − x₁)² + (y₂ − y₁)²]</div>
+      <p class="small muted">A expressão vem do teorema de Pitágoras: as diferenças horizontal e vertical formam os catetos, e o segmento AB é a hipotenusa.</p>
+    </div>
+    <div class="card">
+      <h3>Visualização do teorema de Pitágoras</h3>
+      <div class="canvas-frame"><canvas id="distanceCanvas" width="620" height="390" role="img" aria-label="Segmento diagonal com projeções horizontal e vertical e triângulo retângulo"></canvas><div class="canvas-caption">Exemplo: Δx = 3; Δy = 4; distância = 5 unidades.</div></div>
+      <div class="legend"><span><i class="dot orange"></i> Δx = 3</span><span><i class="dot green"></i> Δy = 4</span><span><i class="dot blue"></i> Distância = 5</span></div>
+    </div>
+  </div>
+  <div class="callout"><strong>Atenção às unidades:</strong> se cada unidade do plano representa 1 km, uma distância de 5 unidades corresponde a 5 km. Se a escala for 1 unidade = 100 m, multiplique a medida encontrada por 100 m.</div>
+</section>
+
+<section class="section" id="medio">
+  <div class="section-head"><div><div class="section-number">03 · Dividir ao meio</div><h2>Ponto médio de um segmento</h2><p>O ponto médio M divide o segmento AB em duas partes de mesma medida. Suas coordenadas são as médias das coordenadas das extremidades.</p></div></div>
+  <div class="two-col">
+    <div class="card">
+      <h3>Fórmula do ponto médio</h3>
+      <div class="formula">M = ((x₁ + x₂)/2, (y₁ + y₂)/2)</div>
+      <ol class="steps"><li>Some as abscissas dos extremos e divida por 2.</li><li>Some as ordenadas dos extremos e divida por 2.</li><li>Escreva o resultado como par ordenado (xM, yM).</li></ol>
+      <div class="callout"><strong>Exemplo resolvido:</strong><br>A(1, 7) e B(11, 3).<br>xM = (1 + 11)/2 = 6.<br>yM = (7 + 3)/2 = 5.<br>Logo, M = (6, 5).</div>
+    </div>
+    <div class="card">
+      <h3>Onde fica o ponto médio?</h3>
+      <div class="canvas-frame"><canvas id="midCanvas" width="620" height="390" role="img" aria-label="Segmento AB com o ponto médio M destacado"></canvas><div class="canvas-caption">M está exatamente na metade do segmento AB.</div></div>
+      <div class="legend"><span><i class="dot orange"></i> A</span><span><i class="dot blue"></i> B</span><span><i class="dot green"></i> M</span></div>
+    </div>
+  </div>
+  <div class="callout"><strong>Quando uma extremidade é desconhecida:</strong> use a mesma fórmula e isole a coordenada que falta. Por exemplo, se M(4, −1) e A(2, 3), então B(6, −5).</div>
+</section>
+
+<section class="section" id="area">
+  <div class="section-head"><div><div class="section-number">04 · Contornar e cobrir</div><h2>Perímetro e área no plano cartesiano</h2><p>Em uma figura desenhada na malha, primeiro identifique os vértices e determine as medidas dos lados. Depois some os lados para obter o perímetro e escolha a fórmula adequada para a área.</p></div></div>
+  <div class="two-col">
+    <div class="card">
+      <h3>Exemplo: trapézio na malha</h3>
+      <div class="canvas-frame"><canvas id="trapezoidCanvas" width="620" height="390" role="img" aria-label="Trapézio com bases de 8 e 4 unidades e altura de 4 unidades"></canvas><div class="canvas-caption">Figura ilustrativa: bases 8 e 4 unidades; altura 4 unidades.</div></div>
+      <p class="small">Área: A = [(8 + 4) × 4]/2 = <strong>24 u²</strong>. Para o perímetro, determine os quatro lados e some suas medidas.</p>
+    </div>
+    <div class="card">
+      <h3>Fórmulas para figuras planas</h3>
+      <div class="table-wrap"><table><thead><tr><th>Figura</th><th>Área</th><th>Perímetro</th></tr></thead><tbody>
+      <tr><td>Quadrado</td><td>A = l²</td><td>P = 4l</td></tr><tr><td>Retângulo</td><td>A = b × h</td><td>P = 2b + 2h</td></tr><tr><td>Triângulo</td><td>A = (b × h)/2</td><td>Soma dos 3 lados</td></tr><tr><td>Trapézio</td><td>A = [(B + b) × h]/2</td><td>Soma dos 4 lados</td></tr><tr><td>Polígono regular</td><td>A = (P × a)/2</td><td>P = n × l</td></tr></tbody></table></div>
+      <div class="callout"><strong>Estratégia:</strong> figuras compostas podem ser divididas em partes conhecidas. Calcule as áreas dessas partes e some ou subtraia conforme o desenho.</div>
+    </div>
+  </div>
+  <div class="grid-2" style="margin-top:16px">
+    <div class="card"><h3>Perímetro não é área</h3><p><strong>Perímetro</strong> mede o contorno e é expresso em unidades lineares (cm, m, u).</p><p><strong>Área</strong> mede a superfície ocupada e é expressa em unidades quadradas (cm², m², u²).</p></div>
+    <div class="card"><h3>Escala no plano</h3><p>Se 1 unidade representa 100 m e um lado mede 8 unidades, seu comprimento real é 8 × 100 = 800 m. Faça a conversão depois de encontrar a medida no plano.</p><p class="small muted">No exemplo de terreno do capítulo 27, o desenho representa uma região em escala; as distâncias dos lados são calculadas antes de obter o perímetro e a área.</p></div>
+  </div>
+</section>
+
+<section class="section" id="poligonos">
+  <div class="section-head"><div><div class="section-number">05 · Polígonos e circunferências</div><h2>Polígonos regulares inscritos e circunscritos</h2><p>Um polígono regular tem todos os lados e todos os ângulos internos congruentes. A circunferência pode passar pelos vértices (polígono inscrito) ou ficar tangente aos lados (polígono circunscrito).</p></div></div>
+  <div class="two-col">
+    <div class="card">
+      <h3>Raio e apótema</h3>
+      <div class="canvas-frame"><canvas id="regularCanvas" width="620" height="390" role="img" aria-label="Quadrado inscrito em uma circunferência com raio e apótema indicados"></canvas><div class="canvas-caption">À esquerda: quadrado inscrito (vértices na circunferência). À direita: hexágono circunscrito (lados tangentes). O raio liga centro a vértice; o apótema é perpendicular ao lado.</div></div>
+      <div class="legend"><span><i class="dot blue"></i> Raio (R)</span><span><i class="dot orange"></i> Apótema (a)</span><span><i class="dot gray"></i> Circunferência</span></div>
+    </div>
+    <div class="card">
+      <h3>Relações importantes</h3>
+      <div class="table-wrap"><table><thead><tr><th>Grandeza</th><th>Relação</th></tr></thead><tbody>
+      <tr><td>Soma dos ângulos internos</td><td>S = (n − 2) × 180°</td></tr><tr><td>Ângulo interno regular</td><td>α = [(n − 2) × 180°]/n</td></tr><tr><td>Perímetro regular</td><td>P = n × l</td></tr><tr><td>Área regular</td><td>A = (P × a)/2</td></tr></tbody></table></div>
+      <div class="callout"><strong>Exemplo do hexágono:</strong> soma dos ângulos = 720°. Como são 6 ângulos iguais, cada ângulo interno mede 720°/6 = 120°.</div>
+      <p class="small muted">No quadrado inscrito em uma circunferência, a diagonal é igual ao diâmetro. Se o raio é 6 cm, a diagonal é 12 cm, o lado é 6√2 cm e o apótema é 3√2 cm.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="volume">
+  <div class="section-head"><div><div class="section-number">06 · Geometria espacial</div><h2>Volume de sólidos geométricos</h2><p>Volume mede o espaço ocupado por um sólido. Para calcular, identifique as dimensões e use a fórmula correspondente à forma geométrica.</p></div></div>
+  <div class="grid-3 solid-cards">
+    <div class="card"><div class="solid-stage"><canvas id="cubeModelCanvas" width="620" height="300" role="img" aria-label="Cubo em perspectiva, com arestas iguais e faces identificadas por cores"></canvas></div><h3>Cubo</h3><div class="formula">V = a³</div><p class="small">As três dimensões são iguais. Exemplo: aresta 5 cm → V = 5 × 5 × 5 = 125 cm³.</p></div>
+    <div class="card"><div class="solid-stage"><canvas id="prismStaticCanvas" width="620" height="300" role="img" aria-label="Paralelepípedo retângulo em perspectiva, com comprimento, largura e altura indicados"></canvas></div><h3>Paralelepípedo retângulo</h3><div class="formula">V = c × l × h</div><p class="small">Multiplique comprimento, largura e altura. Exemplo: 10 × 4 × 3 = 120 cm³.</p></div>
+    <div class="card"><div class="solid-stage"><canvas id="cylinderStaticCanvas" width="620" height="300" role="img" aria-label="Cilindro reto com base circular, raio e altura indicados"></canvas></div><h3>Cilindro reto</h3><div class="formula">V = πr²h</div><p class="small">A base é circular. Use o raio, não o diâmetro. Exemplo: r = 2 m, h = 10 m e π = 3,14 → 125,6 m³.</p></div>
+  </div>
+  <div class="grid-2" style="margin-top:16px">
+    <div class="card"><h3>Unidades de volume e capacidade</h3><div class="table-wrap"><table><thead><tr><th>Equivalência</th><th>Leitura</th></tr></thead><tbody><tr><td>1 m³ = 1.000 dm³</td><td>Um metro cúbico contém mil decímetros cúbicos.</td></tr><tr><td>1 dm³ = 1 L</td><td>Um decímetro cúbico equivale a um litro.</td></tr><tr><td>1 cm³ = 1 mL</td><td>Um centímetro cúbico equivale a um mililitro.</td></tr><tr><td>1 m³ = 1.000 L</td><td>Conversão muito usada em piscinas e reservatórios.</td></tr></tbody></table></div><p class="small muted">Entre unidades cúbicas consecutivas, cada mudança de unidade corresponde a um fator de 1.000.</p></div>
+    <div class="card"><h3>Cuidados antes de calcular</h3><ol class="steps"><li>Identifique a forma geométrica do sólido.</li><li>Confira se todas as dimensões estão na mesma unidade.</li><li>Para o cilindro, transforme diâmetro em raio dividindo por 2.</li><li>Em sólidos vazados, subtraia o volume da cavidade do volume externo.</li><li>Escreva o resultado em unidade cúbica; converta para litros quando solicitado.</li></ol></div>
+  </div>
+  <div class="card volume-simulation" style="margin-top:16px">
+    <h3>Simulação · Altere as dimensões e observe os sólidos mudarem</h3>
+    <p class="small muted">Os controles modificam o desenho em perspectiva e o cálculo. A proporção visual acompanha as dimensões escolhidas; os valores são exemplos didáticos.</p>
+    <div class="volume-sim-grid">
+      <section class="sim-unit" aria-labelledby="prismSimTitle">
+        <h3 id="prismSimTitle">Paralelepípedo retângulo</h3>
+        <div class="solid-model"><canvas id="prismModelCanvas" width="620" height="310" role="img" aria-label="Modelo dinâmico de paralelepípedo retângulo. Comprimento, largura e altura mudam com os controles abaixo."></canvas></div>
+        <div class="dimension-controls">
+          <label class="field">Comprimento <b id="lenVal">4 cm</b><input type="range" id="lenRange" min="1" max="30" value="4" step="1"></label>
+          <label class="field">Largura <b id="widVal">3 cm</b><input type="range" id="widRange" min="1" max="30" value="3" step="1"></label>
+          <label class="field">Altura <b id="heiVal">5 cm</b><input type="range" id="heiRange" min="1" max="30" value="5" step="1"></label>
+        </div>
+        <div class="dimension-readout" id="prismDimensions" aria-live="polite">Comprimento: 4 cm · Largura: 3 cm · Altura: 5 cm</div>
+        <div class="result-line" id="prismOutput" aria-live="polite">V = 4 × 3 × 5 = 60 cm³</div>
+      </section>
+      <section class="sim-unit" aria-labelledby="cylinderSimTitle">
+        <h3 id="cylinderSimTitle">Cilindro reto</h3>
+        <div class="solid-model"><canvas id="cylinderModelCanvas" width="620" height="310" role="img" aria-label="Modelo dinâmico de cilindro reto. Raio da base e altura mudam com os controles abaixo."></canvas></div>
+        <div class="dimension-controls two-controls">
+          <label class="field">Raio da base <b id="radVal">2 cm</b><input type="range" id="radRange" min="1" max="30" value="2" step="1"></label>
+          <label class="field">Altura <b id="cylHeiVal">7 cm</b><input type="range" id="cylHeiRange" min="1" max="30" value="7" step="1"></label>
+        </div>
+        <div class="dimension-readout" id="cylinderDimensions" aria-live="polite">Raio: 2 cm · Altura: 7 cm</div>
+        <div class="result-line" id="cylinderOutput" aria-live="polite">V = 3,14 × 2² × 7 = 87,92 cm³</div>
+      </section>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="avaliacao">
+  <div class="section-head"><div><div class="section-number">Pratique · 40 questões</div><h2>Questionário interativo</h2><p>Marque uma alternativa em cada questão. Você poderá revisar e alterar as respostas antes de finalizar. As respostas corretas e os comentários só serão liberados após a correção.</p></div></div>
+  <div id="quiz">
+    <div class="quiz-top"><strong>Avaliação de Matemática · 9º ano</strong><span class="quiz-count" id="quizCount">0 de 40 respondidas</span></div>
+    <div class="progress" role="progressbar" aria-label="Progresso do questionário" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0" id="progressBar"><span id="progressFill"></span></div>
+    <div class="quiz-tools"><span class="small muted">40 questões · alternativas A, B, C e D · uma resposta correta por questão</span><span class="small muted" id="blankPreview">40 em branco</span></div>
+    <div class="question-grid" id="questionGrid"></div>
+    <div class="quiz-actions"><button class="btn" id="finishBtn" type="button">Finalizar e corrigir</button></div>
+    <p class="quiz-footnote">É possível finalizar com questões em branco. Elas serão contabilizadas separadamente, sem serem confundidas com respostas incorretas.</p>
+  </div>
+  <div class="results" id="results" hidden>
+    <div class="section-head"><div><div class="section-number">Resultado da tentativa</div><h2>Painel de desempenho</h2><p>O diagnóstico abaixo é calculado a partir das respostas registradas nesta tentativa.</p></div></div>
+    <div class="score-grid">
+      <div class="score-card"><span>Acertos</span><strong id="correctCount">0</strong></div><div class="score-card"><span>Erros</span><strong id="wrongCount">0</strong></div><div class="score-card"><span>Em branco</span><strong id="blankCount">0</strong></div><div class="score-card"><span>Aproveitamento geral</span><strong id="overallPct">0%</strong></div>
+    </div>
+    <div class="result-charts">
+      <div class="card"><h3>Distribuição das respostas</h3><canvas id="pieChart" width="520" height="330" role="img" aria-label="Gráfico de pizza com acertos, erros e questões em branco"></canvas><div class="chart-legend" id="pieLegend"></div></div>
+      <div class="card"><h3>Desempenho por conteúdo</h3><p class="small muted">O percentual por conteúdo considera as questões respondidas; as questões em branco aparecem separadamente.</p><div class="bar-list" id="contentBars"></div></div>
+    </div>
+    <div class="card" style="margin-top:16px"><h3>Diagnóstico</h3><div id="diagnosisText"></div></div>
+    <div class="card" style="margin-top:16px"><h3>Plano de estudo orientado</h3><p class="small muted">Os conteúdos são priorizados conforme o percentual de acertos e a presença de questões em branco.</p><div class="study-plan" id="studyPlan"></div></div>
+    <div class="quiz-actions"><button class="btn dark" id="resetBtn" type="button">Reiniciar avaliação</button></div>
+  </div>
+  <section class="section" id="answerKey" hidden>
+    <div class="section-head"><div><div class="section-number">Correção</div><h2>Gabarito comentado</h2><p>Confira a alternativa correta e o raciocínio utilizado em cada questão.</p></div></div>
+    <div class="key-grid" id="keyGrid"></div>
+  </section>
+</section>
+
+<footer class="footer"><div class="footer-grid"><div><strong>Curso Preparatório Professora Samanta</strong><br>Material de revisão de Matemática · 9º ano</div><div>Conteúdo baseado nos anexos desta conversa.<br>Uso educacional · funcionamento local no navegador</div></div><p><strong>Referências utilizadas:</strong> Livro 4, Matemática, 9º ano, capítulo 27 — “Perímetro e área de figuras geométricas no plano cartesiano” (p. 386–397); capítulo 28 — “Volume de sólidos geométricos” (p. 398–409); fotografias de avaliações anexadas (plano cartesiano, distância, ponto médio, polígonos, perímetro, área, cubo, paralelepípedo e cilindro).</p></footer>
+</main>
+<script>
+'use strict';
+const QUESTIONS = [{"cat":"plano","level":"Básica","text":"Os pontos A(3, −2) e B(3, 5) são as extremidades de um segmento. Em relação aos eixos, esse segmento é:","opts":["Paralelo ao eixo y.","Paralelo ao eixo x.","Inclinado em relação aos dois eixos.","Coincidente com o eixo x."],"ans":0,"explain":"Os dois pontos têm a mesma abscissa, x = 3. Portanto, o segmento é vertical e paralelo ao eixo y. Seu comprimento seria |5 − (−2)| = 7 unidades.","graph":{"points":[{"label":"A","x":3,"y":-2},{"label":"B","x":3,"y":5}],"segments":[["A","B"]]}},{"cat":"plano","level":"Básica","text":"Um segmento tem extremidades A(−2, 0) e B(3, 0). Qual afirmação descreve corretamente sua posição?","opts":["É vertical e paralelo ao eixo y.","É horizontal e está sobre o eixo x.","É inclinado em relação aos dois eixos.","Está sobre o eixo y."],"ans":1,"explain":"As duas ordenadas são iguais a zero. Assim, os pontos pertencem ao eixo x e o segmento é horizontal, com comprimento |3 − (−2)| = 5 unidades.","graph":{"points":[{"label":"A","x":-2,"y":0},{"label":"B","x":3,"y":0}],"segments":[["A","B"]]}},{"cat":"plano","level":"Intermediária","text":"Considere o segmento que liga P(−2, 4) a Q(5, −1). Como as coordenadas x e y mudam de um ponto para o outro, o segmento é:","opts":["Paralelo ao eixo x.","Paralelo ao eixo y.","Inclinado em relação aos dois eixos.","Coincidente com o eixo y."],"ans":2,"explain":"A abscissa passa de −2 para 5 e a ordenada passa de 4 para −1. Como nenhuma das coordenadas permanece constante, o segmento é inclinado em relação aos dois eixos.","graph":{"points":[{"label":"P","x":-2,"y":4},{"label":"Q","x":5,"y":-1}],"segments":[["P","Q"]]}},{"cat":"plano","level":"Básica","text":"Uma rua é representada pelo segmento de reta que liga A(−1, 5) a B(4, 5). Qual é sua orientação?","opts":["Vertical, paralela ao eixo y.","Horizontal, paralela ao eixo x.","Inclinada, pois as ordenadas são diferentes.","Sobre o eixo y."],"ans":1,"explain":"As ordenadas são iguais a 5. Logo, o segmento é horizontal e paralelo ao eixo x. A diferença entre as abscissas é 4 − (−1) = 5 unidades.","graph":{"points":[{"label":"A","x":-1,"y":5},{"label":"B","x":4,"y":5}],"segments":[["A","B"]]}},{"cat":"distancia","level":"Básica","text":"Em um mapa cartesiano, cada unidade representa 1 km. Uma escola está no ponto A(2, 1) e uma biblioteca no ponto B(5, 5). Qual é a distância em linha reta entre elas?","opts":["4 km.","5 km.","6 km.","7 km."],"ans":1,"explain":"As diferenças entre as coordenadas são Δx = 5 − 2 = 3 e Δy = 5 − 1 = 4. Pelo teorema de Pitágoras, d = √(3² + 4²) = √25 = 5. Portanto, a distância é 5 km.","graph":{"points":[{"label":"A","x":2,"y":1},{"label":"B","x":5,"y":5}],"segments":[["A","B"]]}},{"cat":"distancia","level":"Básica","text":"Calcule a distância entre A(−4, 3) e B(2, 3), no plano cartesiano.","opts":["5 unidades.","6 unidades.","7 unidades.","8 unidades."],"ans":1,"explain":"Os pontos têm a mesma ordenada, então o segmento é horizontal. Basta calcular a diferença entre as abscissas: d = |2 − (−4)| = 6 unidades.","graph":{"points":[{"label":"A","x":-4,"y":3},{"label":"B","x":2,"y":3}],"segments":[["A","B"]]}},{"cat":"distancia","level":"Básica","text":"A distância entre os pontos P(3, −5) e Q(3, 2) é:","opts":["5 unidades.","6 unidades.","7 unidades.","8 unidades."],"ans":2,"explain":"Os pontos têm a mesma abscissa, então o segmento é vertical. A distância é a diferença absoluta entre as ordenadas: d = |2 − (−5)| = 7 unidades.","graph":{"points":[{"label":"P","x":3,"y":-5},{"label":"Q","x":3,"y":2}],"segments":[["P","Q"]]}},{"cat":"distancia","level":"Intermediária","text":"Um robô percorre em linha reta o plano cartesiano, partindo de A(−1, 2) até B(5, 10). Qual é o comprimento do deslocamento?","opts":["8 unidades.","9 unidades.","10 unidades.","12 unidades."],"ans":2,"explain":"Δx = 5 − (−1) = 6 e Δy = 10 − 2 = 8. Aplicando a fórmula da distância: d = √(6² + 8²) = √(36 + 64) = √100 = 10 unidades.","graph":{"points":[{"label":"A","x":-1,"y":2},{"label":"B","x":5,"y":10}],"segments":[["A","B"]]}},{"cat":"distancia","level":"Avançada","text":"Os pontos A(−2, 1) e B(3, 7) estão no plano cartesiano. Qual expressão representa corretamente a distância entre eles?","opts":["√(5² + 6²), que é √61.","√(5² − 6²), que é √(−11).","5 + 6, que é 11.","√(3² + 7²), que é √58."],"ans":0,"explain":"A diferença entre as abscissas é 3 − (−2) = 5 e entre as ordenadas é 7 − 1 = 6. Logo, d = √(5² + 6²) = √61 ≈ 7,81 unidades. A fórmula soma os quadrados das diferenças.","graph":{"points":[{"label":"A","x":-2,"y":1},{"label":"B","x":3,"y":7}],"segments":[["A","B"]]}},{"cat":"ponto_medio","level":"Básica","text":"Determine o ponto médio do segmento cujas extremidades são A(−6, −2) e B(2, 6).","opts":["(−4, 2).","(−2, 2).","(2, −2).","(−2, 4)."],"ans":1,"explain":"Faça a média das abscissas e a média das ordenadas: xM = [−6 + 2]/2 = −2; yM = [−2 + 6]/2 = 2. Portanto, M = (−2, 2).","graph":{"points":[{"label":"A","x":-6,"y":-2},{"label":"B","x":2,"y":6}],"segments":[["A","B"]]}},{"cat":"ponto_medio","level":"Básica","text":"As extremidades de um segmento são A(1, 7) e B(11, 3). Quais são as coordenadas do ponto médio M?","opts":["(6, 4).","(5, 6).","(6, 5).","(5, 5)."],"ans":2,"explain":"xM = (1 + 11)/2 = 6. yM = (7 + 3)/2 = 5. Assim, o ponto médio é M(6, 5).","graph":{"points":[{"label":"A","x":1,"y":7},{"label":"B","x":11,"y":3}],"segments":[["A","B"]]}},{"cat":"ponto_medio","level":"Intermediária","text":"O ponto A(2, 3) é uma extremidade de um segmento e M(4, −1) é seu ponto médio. Quais são as coordenadas da outra extremidade B?","opts":["(6, −5).","(5, −5).","(6, 5).","(4, −5)."],"ans":0,"explain":"Use 4 = (2 + xB)/2: 8 = 2 + xB, então xB = 6. Para y: −1 = (3 + yB)/2; −2 = 3 + yB, então yB = −5. Logo, B(6, −5).","graph":{"points":[{"label":"A","x":2,"y":3},{"label":"M","x":4,"y":-1}],"segments":[["A","M"]],"extend":["A","M"]}},{"cat":"ponto_medio","level":"Intermediária","text":"Um segmento tem extremidades A(−3, 4) e B(5, −2). O ponto que divide esse segmento em duas partes iguais é:","opts":["(2, 1).","(1, 1).","(1, 2).","(−1, 1)."],"ans":1,"explain":"O ponto médio é obtido pelas médias: xM = (−3 + 5)/2 = 1 e yM = (4 − 2)/2 = 1. Portanto, M(1, 1).","graph":{"points":[{"label":"A","x":-3,"y":4},{"label":"B","x":5,"y":-2}],"segments":[["A","B"]]}},{"cat":"ponto_medio","level":"Avançada","text":"O ponto M(−2, 4) é o ponto médio do segmento AB. Sabendo que A(−5, 2), determine B.","opts":["(1, 6).","(1, 5).","(−1, 6).","(−9, 2)."],"ans":0,"explain":"Para a abscissa: −2 = (−5 + xB)/2, então −4 = −5 + xB e xB = 1. Para a ordenada: 4 = (2 + yB)/2, então 8 = 2 + yB e yB = 6. Logo, B(1, 6).","graph":{"points":[{"label":"A","x":-5,"y":2},{"label":"M","x":-2,"y":4}],"segments":[["A","M"]],"extend":["A","M"]}},{"cat":"area_perimetro","level":"Básica","text":"No plano cartesiano, um retângulo tem vértices A(1, 1), B(7, 1), C(7, 4) e D(1, 4). Cada unidade da malha mede 1 unidade de comprimento. Qual é a área do retângulo?","opts":["15 u².","18 u².","21 u².","24 u²."],"ans":1,"explain":"Pelo gráfico, a base mede 7 − 1 = 6 unidades e a altura mede 4 − 1 = 3 unidades. A área do retângulo é A = base × altura = 6 × 3 = 18 u².","graph":{"points":[{"label":"A","x":1,"y":1},{"label":"B","x":7,"y":1},{"label":"C","x":7,"y":4},{"label":"D","x":1,"y":4}],"polygon":["A","B","C","D"]}},{"cat":"area_perimetro","level":"Básica","text":"A figura ABCD é um retângulo no plano cartesiano, com vértices A(−4, −2), B(4, −2), C(4, 3) e D(−4, 3). Qual é a área dessa figura?","opts":["32 u².","35 u².","40 u².","45 u²."],"ans":2,"explain":"A base mede 4 − (−4) = 8 unidades e a altura mede 3 − (−2) = 5 unidades. Então, A = 8 × 5 = 40 u².","graph":{"points":[{"label":"A","x":-4,"y":-2},{"label":"B","x":4,"y":-2},{"label":"C","x":4,"y":3},{"label":"D","x":-4,"y":3}],"polygon":["A","B","C","D"]}},{"cat":"area_perimetro","level":"Intermediária","text":"Um terreno tem a forma de um trapézio no plano cartesiano, com vértices A(−5, −2), B(5, −2), C(3, 2) e D(−3, 2). Qual é a área do terreno, em unidades quadradas?","opts":["28 u².","30 u².","32 u².","36 u²."],"ans":2,"explain":"A base maior mede 5 − (−5) = 10; a base menor mede 3 − (−3) = 6; e a altura mede 2 − (−2) = 4. A = [(B + b) × h]/2 = [(10 + 6) × 4]/2 = 32 u².","graph":{"points":[{"label":"A","x":-5,"y":-2},{"label":"B","x":5,"y":-2},{"label":"C","x":3,"y":2},{"label":"D","x":-3,"y":2}],"polygon":["A","B","C","D"]}},{"cat":"area_perimetro","level":"Básica","text":"Observe o triângulo ABC representado no plano cartesiano, com A(−5, −2), B(5, −2) e C(0, 4). Qual é a área do triângulo?","opts":["25 u².","28 u².","30 u².","35 u²."],"ans":2,"explain":"A base AB é horizontal e mede 5 − (−5) = 10 unidades. A altura é a distância vertical entre y = −2 e y = 4: 4 − (−2) = 6. A = (10 × 6)/2 = 30 u².","graph":{"points":[{"label":"A","x":-5,"y":-2},{"label":"B","x":5,"y":-2},{"label":"C","x":0,"y":4}],"polygon":["A","B","C"]}},{"cat":"area_perimetro","level":"Intermediária","text":"No plano cartesiano, o retângulo ABCD tem vértices A(1, 1), B(6, 1), C(6, 4) e D(1, 4). Qual é a área desse retângulo?","opts":["12 u².","15 u².","18 u².","20 u²."],"ans":1,"explain":"A base mede 6 − 1 = 5 unidades e a altura mede 4 − 1 = 3 unidades. A área do retângulo é base × altura: A = 5 × 3 = 15 u².","graph":{"points":[{"label":"A","x":1,"y":1},{"label":"B","x":6,"y":1},{"label":"C","x":6,"y":4},{"label":"D","x":1,"y":4}],"polygon":["A","B","C","D"]}},{"cat":"area_perimetro","level":"Básica","text":"Um quadrado está representado no plano cartesiano pelos vértices A(−2, −2), B(2, −2), C(2, 2) e D(−2, 2). Qual é o perímetro desse quadrado?","opts":["12 u.","16 u.","20 u.","24 u."],"ans":1,"explain":"O lado mede 2 − (−2) = 4 unidades. O perímetro do quadrado é P = 4 × lado = 4 × 4 = 16 unidades.","graph":{"points":[{"label":"A","x":-2,"y":-2},{"label":"B","x":2,"y":-2},{"label":"C","x":2,"y":2},{"label":"D","x":-2,"y":2}],"polygon":["A","B","C","D"]}},{"cat":"area_perimetro","level":"Intermediária","text":"Um triângulo tem vértices A(0, 0), B(3, 0) e C(3, 4). Qual é seu perímetro?","opts":["10 unidades.","12 unidades.","14 unidades.","15 unidades."],"ans":1,"explain":"AB = 3 unidades e BC = 4 unidades. O lado AC é a hipotenusa de um triângulo 3-4-5: AC = √(3² + 4²) = 5. Logo, P = 3 + 4 + 5 = 12 unidades.","graph":{"points":[{"label":"A","x":0,"y":0},{"label":"B","x":3,"y":0},{"label":"C","x":3,"y":4}],"polygon":["A","B","C"]}},{"cat":"poligonos","level":"Intermediária","text":"Qual é a soma das medidas dos ângulos internos de um hexágono?","opts":["540°.","600°.","720°.","900°."],"ans":2,"explain":"A soma dos ângulos internos de um polígono de n lados é S = (n − 2) × 180°. Para o hexágono, S = (6 − 2) × 180° = 720°."},{"cat":"poligonos","level":"Básica","text":"Uma porca tem formato de hexágono regular. Quanto mede cada ângulo interno desse polígono?","opts":["108°.","120°.","135°.","150°."],"ans":1,"explain":"Em um polígono regular, os ângulos internos têm a mesma medida. No hexágono, cada ângulo mede 720°/6 = 120°."},{"cat":"poligonos","level":"Avançada","text":"Um quadrado está inscrito em uma circunferência de raio 6 cm. Qual é a medida de seu apótema?","opts":["3√2 cm.","6√2 cm.","6 cm.","12 cm."],"ans":0,"explain":"O raio da circunferência é a metade da diagonal do quadrado, então a diagonal mede 12 cm. Como d = lado × √2, o lado mede 12/√2 = 6√2 cm. O apótema do quadrado é a distância do centro ao lado, igual à metade do lado: a = 3√2 cm."},{"cat":"poligonos","level":"Avançada","text":"Um triângulo equilátero está inscrito em uma circunferência de raio 1 cm. Qual é a medida do lado do triângulo?","opts":["1 cm.","√2 cm.","√3 cm.","2 cm."],"ans":2,"explain":"No triângulo equilátero, o raio da circunferência circunscrita R e o lado s se relacionam por R = s/√3. Como R = 1, então s = √3 cm."},{"cat":"poligonos","level":"Intermediária","text":"Um hexágono regular tem lado de 4 cm e apótema de 2√3 cm. Qual é sua área?","opts":["12√3 cm².","18√3 cm².","24√3 cm².","48√3 cm²."],"ans":2,"explain":"O perímetro é P = 6 × 4 = 24 cm. A área de um polígono regular é A = (P × apótema)/2. Assim, A = (24 × 2√3)/2 = 24√3 cm²."},{"cat":"volume_prismas","level":"Básica","text":"Um cubo possui aresta de 5 cm. Qual é seu volume?","opts":["25 cm³.","75 cm³.","100 cm³.","125 cm³."],"ans":3,"explain":"O volume do cubo é V = a³. Substituindo a = 5 cm: V = 5 × 5 × 5 = 125 cm³."},{"cat":"volume_prismas","level":"Intermediária","text":"A base de um cubo é um quadrado de perímetro 20 cm. Qual é o volume do cubo?","opts":["100 cm³.","125 cm³.","150 cm³.","200 cm³."],"ans":1,"explain":"O lado do quadrado é 20/4 = 5 cm. Essa medida é a aresta do cubo. Logo, V = 5³ = 125 cm³."},{"cat":"volume_prismas","level":"Intermediária","text":"Uma caixa cúbica tem aresta de 3,5 cm. Qual é seu volume?","opts":["40,875 cm³.","42,875 cm³.","43,875 cm³.","45,5 cm³."],"ans":1,"explain":"V = a³ = 3,5 × 3,5 × 3,5. Primeiro, 3,5 × 3,5 = 12,25; depois, 12,25 × 3,5 = 42,875 cm³."},{"cat":"volume_prismas","level":"Básica","text":"Um paralelepípedo retângulo mede 10 cm de comprimento, 4 cm de largura e 3 cm de altura. Qual é seu volume?","opts":["60 cm³.","100 cm³.","120 cm³.","140 cm³."],"ans":2,"explain":"O volume é o produto das três dimensões: V = comprimento × largura × altura = 10 × 4 × 3 = 120 cm³."},{"cat":"volume_prismas","level":"Avançada","text":"Uma piscina em forma de bloco retangular mede 20 m × 15 m e está com água até a altura de 2 m. Um produto é dosado na proporção de 1 pacote para cada 5.000 litros. Quantos pacotes são necessários? Considere 1 m³ = 1.000 L.","opts":["100 pacotes.","120 pacotes.","150 pacotes.","240 pacotes."],"ans":1,"explain":"Volume de água: V = 20 × 15 × 2 = 600 m³. Convertendo: 600 × 1.000 = 600.000 L. Dividindo pela proporção: 600.000/5.000 = 120 pacotes."},{"cat":"volume_prismas","level":"Avançada","text":"Um aquário mede 30 cm de comprimento, 18 cm de largura e 24 cm de altura. A água ocupa 2/3 da altura. Qual é o volume de água, em cm³?","opts":["4.320 cm³.","7.200 cm³.","8.640 cm³.","12.960 cm³."],"ans":2,"explain":"A altura da água é (2/3) × 24 = 16 cm. Então, V = 30 × 18 × 16 = 8.640 cm³. Como 1.000 cm³ = 1 L, isso corresponde a 8,64 L."},{"cat":"volume_prismas","level":"Avançada","text":"Um porta-lápis é feito de madeira no formato de um cubo vazado. A aresta externa mede 12 cm e a cavidade interna é um cubo de aresta 8 cm. Qual é o volume de madeira utilizado?","opts":["864 cm³.","1.000 cm³.","1.216 cm³.","1.728 cm³."],"ans":2,"explain":"Calcule o volume externo e subtraia a cavidade. V externo = 12³ = 1.728 cm³. V interno = 8³ = 512 cm³. Madeira = 1.728 − 512 = 1.216 cm³."},{"cat":"volume_prismas","level":"Intermediária","text":"Um prisma tem área da base igual a 48 cm² e altura de 9 cm. Qual é seu volume?","opts":["384 cm³.","420 cm³.","432 cm³.","480 cm³."],"ans":2,"explain":"O volume de um prisma é a área da base multiplicada pela altura: V = Ab × h = 48 × 9 = 432 cm³."},{"cat":"volume_cilindro","level":"Básica","text":"Um cilindro reto tem raio da base de 2 m e altura de 10 m. Considerando π = 3,14, qual é seu volume?","opts":["62,8 m³.","100,48 m³.","125,6 m³.","251,2 m³."],"ans":2,"explain":"A fórmula é V = πr²h. Então, V = 3,14 × 2² × 10 = 3,14 × 4 × 10 = 125,6 m³."},{"cat":"volume_cilindro","level":"Intermediária","text":"Uma lata cilíndrica tem raio de 3 cm e altura de 8 cm. Adote π = 3,14. Qual é seu volume?","opts":["150,72 cm³.","226,08 cm³.","254,34 cm³.","339,12 cm³."],"ans":1,"explain":"V = πr²h = 3,14 × 3² × 8 = 3,14 × 9 × 8 = 226,08 cm³."},{"cat":"volume_cilindro","level":"Básica","text":"Um cilindro tem diâmetro de 10 cm e altura de 4 cm. Usando π = 3,14, determine seu volume.","opts":["157 cm³.","314 cm³.","628 cm³.","1.256 cm³."],"ans":1,"explain":"O raio é metade do diâmetro: r = 10/2 = 5 cm. Logo, V = 3,14 × 5² × 4 = 3,14 × 25 × 4 = 314 cm³."},{"cat":"volume_cilindro","level":"Avançada","text":"Um cilindro possui volume de 314 cm³ e raio da base de 5 cm. Considerando π = 3,14, qual é sua altura?","opts":["2 cm.","3 cm.","4 cm.","5 cm."],"ans":2,"explain":"Partimos de V = πr²h e isolamos h: h = V/(πr²). Assim, h = 314/(3,14 × 25) = 314/78,5 = 4 cm."},{"cat":"volume_cilindro","level":"Intermediária","text":"Uma embalagem cilíndrica possui raio de 3 cm e altura de 12 cm. Adote π = 3,14. Qual é o volume aproximado?","opts":["226,08 cm³.","339,12 cm³.","376,8 cm³.","452,16 cm³."],"ans":1,"explain":"V = πr²h = 3,14 × 3² × 12 = 3,14 × 9 × 12 = 339,12 cm³."},{"cat":"volume_cilindro","level":"Avançada","text":"Um reservatório cilíndrico tem volume de 6,28 m³ e raio da base igual a 1 m. Considerando π = 3,14, qual é a altura do reservatório?","opts":["1 m.","2 m.","3 m.","4 m."],"ans":1,"explain":"Isolando h na fórmula V = πr²h: h = 6,28/(3,14 × 1²) = 6,28/3,14 = 2 m."}];
+const CATEGORIES = {"plano": {"name": "Coordenadas e posição de segmentos", "short": "Plano cartesiano", "tip": "Releia a representação de pontos, a identificação de abscissa (x) e ordenada (y) e as posições horizontal, vertical e inclinada.", "part": "Seção “Plano cartesiano e segmentos”.", "practice": "Marque pares ordenados em uma malha e classifique segmentos verificando qual coordenada permanece igual.", "goal": "Identificar corretamente a posição de um segmento a partir das coordenadas de suas extremidades."}, "distancia": {"name": "Distância entre dois pontos", "short": "Distância", "tip": "Retome os três casos: mesma ordenada, mesma abscissa e coordenadas diferentes. Neste último, use o teorema de Pitágoras.", "part": "Seção “Distância entre dois pontos”.", "practice": "Resolva exercícios de deslocamento horizontal, vertical e diagonal, incluindo situações com escala em quilômetros ou metros.", "goal": "Escolher a estratégia adequada e calcular a distância com unidade correta."}, "ponto_medio": {"name": "Ponto médio de um segmento", "short": "Ponto médio", "tip": "Revise a média das abscissas e a média das ordenadas. Quando o ponto médio e uma extremidade forem conhecidos, isole a coordenada desconhecida.", "part": "Seção “Ponto médio”.", "practice": "Calcule pontos médios e descubra uma extremidade quando a outra extremidade e o ponto médio forem dados.", "goal": "Determinar coordenadas do ponto médio e recuperar uma extremidade desconhecida."}, "area_perimetro": {"name": "Perímetro e área no plano cartesiano", "short": "Área e perímetro", "tip": "Retome como calcular lados por diferença de coordenadas ou distância e como decompor figuras em retângulos, triângulos e trapézios. Diferencie unidade de comprimento e unidade quadrada.", "part": "Seção “Perímetro e área no plano cartesiano”.", "practice": "Desenhe figuras em malha quadriculada, determine as medidas dos lados e calcule perímetro e área com a fórmula adequada.", "goal": "Calcular perímetros e áreas sem confundir unidades lineares e quadradas."}, "poligonos": {"name": "Polígonos regulares inscritos e circunscritos", "short": "Polígonos regulares", "tip": "Revise soma e medida dos ângulos internos, raio, lado e apótema. Para área, use A = (P × apótema)/2.", "part": "Seção “Polígonos regulares”.", "practice": "Resolva problemas de hexágonos e octógonos regulares e de quadrado/triângulo inscritos em circunferências.", "goal": "Relacionar as medidas do polígono à circunferência e calcular ângulos, apótema e área."}, "volume_prismas": {"name": "Volume de cubos, paralelepípedos e prismas", "short": "Cubo e paralelepípedo", "tip": "Retome V = a³ para o cubo e V = comprimento × largura × altura (ou área da base × altura) para o bloco retangular. Revise conversões e volumes vazados.", "part": "Seção “Volume de sólidos geométricos”.", "practice": "Resolva situações com caixas, piscinas e aquários; confira a unidade antes de converter cm³, m³ e litros.", "goal": "Calcular volumes e realizar conversões sem perder fatores de escala."}, "volume_cilindro": {"name": "Volume do cilindro", "short": "Cilindro", "tip": "Releia V = πr²h. Lembre-se de que o raio é metade do diâmetro e que, ao procurar a altura, é preciso isolar h na fórmula.", "part": "Seção “Volume do cilindro”.", "practice": "Calcule volumes e alturas de latas e reservatórios, mantendo as unidades consistentes e usando o valor de π indicado.", "goal": "Aplicar a fórmula do cilindro e resolver problemas com uma dimensão desconhecida."}};
+const LETTERS = ['A','B','C','D'];
+const CATEGORY_ORDER = ['plano','distancia','ponto_medio','area_perimetro','poligonos','volume_prismas','volume_cilindro'];
+const CAT_NAMES = {plano:'Coordenadas e segmentos',distancia:'Distância entre pontos',ponto_medio:'Ponto médio',area_perimetro:'Perímetro e área',poligonos:'Polígonos regulares',volume_prismas:'Cubo, paralelepípedo e prismas',volume_cilindro:'Cilindro'};
+let answers = Array(QUESTIONS.length).fill(null);
+let finalized = false;
+const $ = id => document.getElementById(id);
+const fmt = (n, digits=2) => Number(n).toLocaleString('pt-BR',{maximumFractionDigits:digits});
+
+function setupCanvas(canvas, drawFn){
+  if(!canvas) return;
+  if(canvas._ro) canvas._ro.disconnect();
+  const draw=()=>{
+    const cssW=Math.max(260,canvas.clientWidth||canvas.parentElement?.clientWidth||560);
+    const ratio=390/620;
+    const cssH=Math.max(160,cssW*ratio);
+    const dpr=Math.min(window.devicePixelRatio||1,2);
+    canvas.width=Math.round(cssW*dpr); canvas.height=Math.round(cssH*dpr);
+    const ctx=canvas.getContext('2d'); ctx.setTransform(dpr,0,0,dpr,0,0);
+    drawFn(ctx,cssW,cssH);
+  };
+  draw();
+  if('ResizeObserver' in window){const ro=new ResizeObserver(draw);ro.observe(canvas.parentElement||canvas);canvas._ro=ro;}
+  else window.addEventListener('resize',draw);
+  canvas._redraw=draw;
+}
+function axes(ctx,w,h,range={xmin:-4,xmax:8,ymin:-4,ymax:8}){
+  const pad=38, sx=(w-2*pad)/(range.xmax-range.xmin), sy=(h-2*pad)/(range.ymax-range.ymin);
+  const X=x=>pad+(x-range.xmin)*sx, Y=y=>h-pad-(y-range.ymin)*sy;
+  ctx.clearRect(0,0,w,h); ctx.fillStyle='#fff';ctx.fillRect(0,0,w,h);
+  ctx.strokeStyle='#ececec';ctx.lineWidth=1;
+  for(let x=Math.ceil(range.xmin);x<=range.xmax;x++){ctx.beginPath();ctx.moveTo(X(x),pad/2);ctx.lineTo(X(x),h-pad/2);ctx.stroke();}
+  for(let y=Math.ceil(range.ymin);y<=range.ymax;y++){ctx.beginPath();ctx.moveTo(pad/2,Y(y));ctx.lineTo(w-pad/2,Y(y));ctx.stroke();}
+  ctx.strokeStyle='#4b4b4b';ctx.lineWidth=1.7;
+  if(range.xmin<=0&&range.xmax>=0){ctx.beginPath();ctx.moveTo(X(0),pad/2);ctx.lineTo(X(0),h-pad/2);ctx.stroke();}
+  if(range.ymin<=0&&range.ymax>=0){ctx.beginPath();ctx.moveTo(pad/2,Y(0));ctx.lineTo(w-pad/2,Y(0));ctx.stroke();}
+  ctx.fillStyle='#555';ctx.font='11px system-ui';ctx.textAlign='center';
+  for(let x=Math.ceil(range.xmin);x<=range.xmax;x++){if(x!==0)ctx.fillText(String(x),X(x),Y(0)+14);}
+  ctx.textAlign='right';for(let y=Math.ceil(range.ymin);y<=range.ymax;y++){if(y!==0)ctx.fillText(String(y),X(0)-7,Y(y)+4);}
+  ctx.font='bold 12px system-ui';ctx.fillText('x',w-17,Y(0)-8);ctx.textAlign='left';ctx.fillText('y',X(0)+7,17);
+  return {X,Y};
+}
+function drawPoint(ctx,x,y,label,color,px,py){ctx.fillStyle=color;ctx.beginPath();ctx.arc(px,py,5,0,Math.PI*2);ctx.fill();ctx.font='bold 12px system-ui';ctx.fillStyle='#202124';ctx.fillText(`${label}(${x}, ${y})`,px+8,py-8);}
+function drawCoordinateCanvas(id,a={x:-2,y:1},b={x:4,y:5}){
+  const c=$(id);if(!c)return;
+  setupCanvas(c,(ctx,w,h)=>{const xmin=Math.min(-5,a.x-1,b.x-1),xmax=Math.max(7,a.x+1,b.x+1),ymin=Math.min(-3,a.y-1,b.y-1),ymax=Math.max(8,a.y+1,b.y+1);const {X,Y}=axes(ctx,w,h,{xmin,xmax,ymin,ymax});ctx.strokeStyle='#6c6c6c';ctx.lineWidth=2.5;ctx.beginPath();ctx.moveTo(X(a.x),Y(a.y));ctx.lineTo(X(b.x),Y(b.y));ctx.stroke();drawPoint(ctx,a.x,a.y,'A','#f58220',X(a.x),Y(a.y));drawPoint(ctx,b.x,b.y,'B','#2d6fb4',X(b.x),Y(b.y));});
+}
+function drawDistance(){const c=$('distanceCanvas');if(!c)return;setupCanvas(c,(ctx,w,h)=>{const {X,Y}=axes(ctx,w,h,{xmin:-1,xmax:7,ymin:-1,ymax:7});const A={x:1,y:1},B={x:4,y:5},C={x:4,y:1};ctx.setLineDash([6,4]);ctx.strokeStyle='#999';ctx.lineWidth=1.8;ctx.beginPath();ctx.moveTo(X(A.x),Y(A.y));ctx.lineTo(X(C.x),Y(C.y));ctx.lineTo(X(B.x),Y(B.y));ctx.stroke();ctx.setLineDash([]);ctx.strokeStyle='#2d6fb4';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(X(A.x),Y(A.y));ctx.lineTo(X(B.x),Y(B.y));ctx.stroke();drawPoint(ctx,1,1,'A','#f58220',X(1),Y(1));drawPoint(ctx,4,5,'B','#2d6fb4',X(4),Y(5));ctx.fillStyle='#a44d0b';ctx.font='bold 12px system-ui';ctx.fillText('Δx = 3', (X(1)+X(4))/2-22,Y(1)+22);ctx.fillStyle='#16865c';ctx.fillText('Δy = 4',X(4)+8,(Y(1)+Y(5))/2);ctx.fillStyle='#2d6fb4';ctx.fillText('d = 5', (X(1)+X(4))/2-12,(Y(1)+Y(5))/2-12);});}
+function drawMid(){const c=$('midCanvas');if(!c)return;setupCanvas(c,(ctx,w,h)=>{const {X,Y}=axes(ctx,w,h,{xmin:-1,xmax:12,ymin:0,ymax:10});const A={x:1,y:7},B={x:11,y:3},M={x:6,y:5};ctx.strokeStyle='#555';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(X(A.x),Y(A.y));ctx.lineTo(X(B.x),Y(B.y));ctx.stroke();drawPoint(ctx,1,7,'A','#f58220',X(1),Y(7));drawPoint(ctx,11,3,'B','#2d6fb4',X(11),Y(3));drawPoint(ctx,6,5,'M','#20936a',X(6),Y(5));ctx.setLineDash([4,4]);ctx.strokeStyle='#20936a';ctx.beginPath();ctx.moveTo(X(6),Y(5));ctx.lineTo(X(6),Y(0));ctx.stroke();ctx.setLineDash([]);});}
+function drawTrap(){const c=$('trapezoidCanvas');if(!c)return;setupCanvas(c,(ctx,w,h)=>{const {X,Y}=axes(ctx,w,h,{xmin:-1,xmax:10,ymin:-1,ymax:7});const p=[[0,0],[8,0],[6,4],[2,4]];ctx.beginPath();p.forEach((v,i)=>i?ctx.lineTo(X(v[0]),Y(v[1])):ctx.moveTo(X(v[0]),Y(v[1])));ctx.closePath();ctx.fillStyle='rgba(245,130,32,.20)';ctx.fill();ctx.strokeStyle='#d46d18';ctx.lineWidth=3;ctx.stroke();ctx.setLineDash([5,4]);ctx.strokeStyle='#20936a';ctx.beginPath();ctx.moveTo(X(2),Y(0));ctx.lineTo(X(2),Y(4));ctx.stroke();ctx.setLineDash([]);ctx.fillStyle='#8e4b11';ctx.font='bold 12px system-ui';ctx.fillText('B = 8',X(4)-10,Y(0)+18);ctx.fillText('b = 4',X(4)-10,Y(4)-10);ctx.fillStyle='#16865c';ctx.fillText('h = 4',X(2)+7,(Y(0)+Y(4))/2);});}
+function drawRegular(){const c=$('regularCanvas');if(!c)return;setupCanvas(c,(ctx,w,h)=>{ctx.clearRect(0,0,w,h);ctx.fillStyle='#fff';ctx.fillRect(0,0,w,h);const r=Math.min(w*.13,h*.30),cy=h*.48,cx1=w*.25,cx2=w*.75;
+ // Polígono inscrito: os quatro vértices do quadrado pertencem à circunferência.
+ ctx.strokeStyle='#9a9a9a';ctx.lineWidth=2;ctx.beginPath();ctx.arc(cx1,cy,r,0,Math.PI*2);ctx.stroke();
+ const sq=[];for(let i=0;i<4;i++){const t=-Math.PI/2+i*Math.PI/2;sq.push([cx1+r*Math.cos(t),cy+r*Math.sin(t)]);}ctx.beginPath();sq.forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));ctx.closePath();ctx.strokeStyle='#444';ctx.lineWidth=2.6;ctx.stroke();
+ ctx.fillStyle='#202124';ctx.beginPath();ctx.arc(cx1,cy,3.5,0,Math.PI*2);ctx.fill();
+ const vx=sq[0],vy=sq[1],mx=(sq[0][0]+sq[1][0])/2,my=(sq[0][1]+sq[1][1])/2;
+ ctx.strokeStyle='#2d6fb4';ctx.lineWidth=2.8;ctx.beginPath();ctx.moveTo(cx1,cy);ctx.lineTo(vx,vy);ctx.stroke();
+ ctx.strokeStyle='#f58220';ctx.beginPath();ctx.moveTo(cx1,cy);ctx.lineTo(mx,my);ctx.stroke();
+ ctx.fillStyle='#2d6fb4';ctx.font='bold 12px system-ui';ctx.fillText('R',cx1-16,cy-r*.48);ctx.fillStyle='#a44d0b';ctx.fillText('a',mx+7,my+3);ctx.fillStyle='#222';ctx.fillText('O',cx1-13,cy+17);ctx.font='bold 12px system-ui';ctx.textAlign='center';ctx.fillText('INSCRITO',cx1,cy+r+27);
+ // Polígono circunscrito: a circunferência é tangente aos seis lados do hexágono.
+ const outer=r/Math.cos(Math.PI/6),hex=[];for(let i=0;i<6;i++){const t=-Math.PI/6+i*Math.PI/3;hex.push([cx2+outer*Math.cos(t),cy+outer*Math.sin(t)]);}ctx.beginPath();hex.forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));ctx.closePath();ctx.strokeStyle='#444';ctx.lineWidth=2.6;ctx.stroke();ctx.strokeStyle='#9a9a9a';ctx.lineWidth=2;ctx.beginPath();ctx.arc(cx2,cy,r,0,Math.PI*2);ctx.stroke();
+ const hm=[(hex[0][0]+hex[1][0])/2,(hex[0][1]+hex[1][1])/2];ctx.strokeStyle='#f58220';ctx.lineWidth=2.8;ctx.beginPath();ctx.moveTo(cx2,cy);ctx.lineTo(hm[0],hm[1]);ctx.stroke();ctx.fillStyle='#f58220';ctx.beginPath();ctx.arc(hm[0],hm[1],3,0,Math.PI*2);ctx.fill();ctx.fillStyle='#a44d0b';ctx.fillText('a',hm[0]+7,hm[1]+4);ctx.fillStyle='#202124';ctx.beginPath();ctx.arc(cx2,cy,3.5,0,Math.PI*2);ctx.fill();ctx.textAlign='center';ctx.font='bold 12px system-ui';ctx.fillText('CIRCUNSCRITO',cx2,cy+outer+27);
+ ctx.textAlign='left';
+ });}
+function updateCoordSimulation(){
+ const vals=['ax','ay','bx','by'].map(id=>Number($(id).value));
+ if(vals.some(v=>!Number.isFinite(v)||v < -8||v>8)){ $('coordResult').textContent='Informe coordenadas inteiras entre −8 e 8.';return; }
+ const [x1,y1,x2,y2]=vals;drawCoordinateCanvas('coordInteractive',{x:x1,y:y1},{x:x2,y:y2});
+ const dx=x2-x1,dy=y2-y1,d=Math.hypot(dx,dy),mx=(x1+x2)/2,my=(y1+y2)/2;
+ let pos=(dx===0&&dy===0)?'Os pontos coincidem':(dx===0?'segmento vertical, paralelo ao eixo y':(dy===0?'segmento horizontal, paralelo ao eixo x':'segmento inclinado'));
+ $('coordResult').textContent=`${pos}. Δx = ${Math.abs(dx)}; Δy = ${Math.abs(dy)}. Distância: ${fmt(d)} unidade(s). Ponto médio: (${fmt(mx)}, ${fmt(my)}).`;
+}
+function setupModelCanvas(canvas, drawFn){
+ if(!canvas) return;
+ if(canvas._ro) canvas._ro.disconnect();
+ const draw=()=>{
+  const cssW=Math.max(260,canvas.clientWidth||canvas.parentElement?.clientWidth||560);
+  const cssH=Math.max(190,cssW*.58);
+  const dpr=Math.min(window.devicePixelRatio||1,2);
+  canvas.width=Math.round(cssW*dpr);canvas.height=Math.round(cssH*dpr);
+  const ctx=canvas.getContext('2d');ctx.setTransform(dpr,0,0,dpr,0,0);
+  drawFn(ctx,cssW,cssH);
+ };
+ draw();
+ if('ResizeObserver' in window){const ro=new ResizeObserver(draw);ro.observe(canvas.parentElement||canvas);canvas._ro=ro;}
+ else window.addEventListener('resize',draw);
+ canvas._redraw=draw;
+}
+function polygonPath(ctx,pts){ctx.beginPath();pts.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));ctx.closePath();}
+function arrowLine(ctx,a,b,label,offsetX=0,offsetY=0,color='#75400f'){
+ const dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy)||1,ux=dx/len,uy=dy/len;
+ const p1={x:a.x+offsetX,y:a.y+offsetY},p2={x:b.x+offsetX,y:b.y+offsetY};
+ ctx.save();ctx.strokeStyle=color;ctx.fillStyle=color;ctx.lineWidth=1.4;ctx.beginPath();ctx.moveTo(p1.x,p1.y);ctx.lineTo(p2.x,p2.y);ctx.stroke();
+ const size=5;[[p1,1],[p2,-1]].forEach(([p,sgn])=>{ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(p.x+sgn*ux*size-uy*size*.55,p.y+sgn*uy*size+ux*size*.55);ctx.lineTo(p.x+sgn*ux*size+uy*size*.55,p.y+sgn*uy*size-ux*size*.55);ctx.closePath();ctx.fill();});
+ ctx.font='bold 12px system-ui';ctx.textAlign='center';ctx.fillText(label,(p1.x+p2.x)/2+(-uy)*12,(p1.y+p2.y)/2+(ux)*12);ctx.restore();
+}
+function drawDimensionTag(ctx, text, cx, cy, color, W, H){
+ const font='bold 12px system-ui';ctx.save();ctx.font=font;
+ const boxW=Math.ceil(ctx.measureText(text).width)+16,boxH=24;
+ const x=Math.max(5,Math.min(W-boxW-5,cx-boxW/2));
+ const y=Math.max(5,Math.min(H-boxH-5,cy-boxH/2));
+ ctx.fillStyle='#fff';ctx.strokeStyle=color;ctx.lineWidth=1.3;
+ const r=7;ctx.beginPath();ctx.moveTo(x+r,y);ctx.lineTo(x+boxW-r,y);ctx.quadraticCurveTo(x+boxW,y,x+boxW,y+r);ctx.lineTo(x+boxW,y+boxH-r);ctx.quadraticCurveTo(x+boxW,y+boxH,x+boxW-r,y+boxH);ctx.lineTo(x+r,y+boxH);ctx.quadraticCurveTo(x,y+boxH,x,y+boxH-r);ctx.lineTo(x,y+r);ctx.quadraticCurveTo(x,y,x+r,y);ctx.closePath();ctx.fill();ctx.stroke();
+ ctx.fillStyle=color;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,x+boxW/2,y+boxH/2);ctx.restore();
+}
+function markDimensionEdge(ctx,a,b,color){
+ const dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy)||1;
+ const ux=dx/len,uy=dy/len;
+ const p1={x:a.x+ux*len*.2,y:a.y+uy*len*.2},p2={x:b.x-ux*len*.2,y:b.y-uy*len*.2};
+ ctx.save();ctx.strokeStyle=color;ctx.lineWidth=4;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(p1.x,p1.y);ctx.lineTo(p2.x,p2.y);ctx.stroke();
+ ctx.fillStyle=color;[p1,p2].forEach(p=>{ctx.beginPath();ctx.arc(p.x,p.y,3.2,0,Math.PI*2);ctx.fill();});ctx.restore();
+}
+function drawPrismModel(canvasId,l,w,h){
+ const canvas=$(canvasId);if(!canvas)return;
+ setupModelCanvas(canvas,(ctx,W,H)=>{
+  ctx.clearRect(0,0,W,H);ctx.fillStyle='#fff';ctx.fillRect(0,0,W,H);
+  // Escala única para as três dimensões: o sólido muda proporcionalmente aos controles.
+  const unit=Math.min((W-150)/(.64*(l+w)),(H-86)/(.88*h+.31*(l+w)));
+  const vx={x:l*.64*unit,y:l*.31*unit},vy={x:-w*.64*unit,y:w*.31*unit},vz={x:0,y:-h*.88*unit};
+  const ox=W/2-(vx.x+vy.x)/2;
+  const minY=Math.min(0,vz.y),maxY=Math.max(0,vx.y+vy.y);
+  const oy=H/2-(minY+maxY)/2;
+  const add=(a,b,c)=>({x:ox+(a?vx.x:0)+(b?vy.x:0)+(c?vz.x:0),y:oy+(a?vx.y:0)+(b?vy.y:0)+(c?vz.y:0)});
+  const O=add(0,0,0),X=add(1,0,0),Y=add(0,1,0),XY=add(1,1,0),Ot=add(0,0,1),Xt=add(1,0,1),Yt=add(0,1,1),XYt=add(1,1,1);
+  // Faces visíveis do paralelepípedo.
+  [[ [O,X,Xt,Ot], '#f2a04a' ],[[O,Y,Yt,Ot],'#d47a2c'],[[Ot,Xt,XYt,Yt],'#ffd5ad']].forEach(([pts,fill])=>{polygonPath(ctx,pts);ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle='#75400f';ctx.lineWidth=2;ctx.stroke();});
+  ctx.strokeStyle='#75400f';ctx.lineWidth=1.5;[[X,XY],[Y,XY],[XY,XYt]].forEach(([a,b])=>{ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();});
+  // Cada letra acompanha sua dimensão, com identificação externa à face.
+  const colorC='#b65b16',colorL='#2569a7',colorH='#25805e';
+  markDimensionEdge(ctx,O,X,colorC);markDimensionEdge(ctx,O,Y,colorL);markDimensionEdge(ctx,X,Xt,colorH);
+  const midC={x:(O.x+X.x)/2,y:(O.y+X.y)/2};
+  const midL={x:(O.x+Y.x)/2,y:(O.y+Y.y)/2};
+  const midH={x:(X.x+Xt.x)/2,y:(X.y+Xt.y)/2};
+  drawDimensionTag(ctx,`c = ${l} cm`,midC.x+5,midC.y+29,colorC,W,H);
+  drawDimensionTag(ctx,`l = ${w} cm`,midL.x-28,midL.y+10,colorL,W,H);
+  drawDimensionTag(ctx,`h = ${h} cm`,midH.x+43,midH.y,colorH,W,H);
+  ctx.fillStyle='#666';ctx.font='11px system-ui';ctx.textAlign='center';ctx.textBaseline='alphabetic';ctx.fillText('Comprimento (c) · largura (l) · altura (h)',W/2,H-7);
+ });
+}
+function drawCylinderModel(canvasId,r,h){
+ const canvas=$(canvasId);if(!canvas)return;
+ setupModelCanvas(canvas,(ctx,W,H)=>{
+  ctx.clearRect(0,0,W,H);ctx.fillStyle='#fff';ctx.fillRect(0,0,W,H);
+  // A mesma escala representa raio e altura; a elipse mostra a base circular em perspectiva.
+  const unit=Math.min((W-148)/(2*r),(H-82)/(h+.5*r));
+  const rx=r*unit,ry=Math.max(7,rx*.25),bodyH=h*unit,cx=W/2-24;
+  const top=(H-(bodyH+2*ry))/2+ry,bottom=top+bodyH,right=cx+rx;
+  const grad=ctx.createLinearGradient(cx-rx,0,cx+rx,0);grad.addColorStop(0,'#b85d19');grad.addColorStop(.25,'#e88732');grad.addColorStop(.55,'#ffb15f');grad.addColorStop(1,'#b85d19');
+  // Lateral e base inferior.
+  ctx.fillStyle=grad;ctx.fillRect(cx-rx,top,rx*2,bodyH);
+  ctx.strokeStyle='#854510';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(cx-rx,top);ctx.lineTo(cx-rx,bottom);ctx.moveTo(cx+rx,top);ctx.lineTo(cx+rx,bottom);ctx.stroke();
+  ctx.beginPath();ctx.ellipse(cx,bottom,rx,ry,0,0,Math.PI*2);ctx.fillStyle='#d97825';ctx.fill();ctx.strokeStyle='#854510';ctx.stroke();
+  // Face superior.
+  ctx.beginPath();ctx.ellipse(cx,top,rx,ry,0,0,Math.PI*2);ctx.fillStyle='#ffc27f';ctx.fill();ctx.strokeStyle='#854510';ctx.lineWidth=2;ctx.stroke();
+  // Raio: segmento parte do centro e termina exatamente na borda da base.
+  const rEnd={x:cx+rx*.78,y:top};ctx.strokeStyle='#2569a7';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(cx,top);ctx.lineTo(rEnd.x,top);ctx.stroke();
+  ctx.fillStyle='#2569a7';ctx.beginPath();ctx.arc(cx,top,3.5,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.arc(rEnd.x,top,3,0,Math.PI*2);ctx.fill();
+  drawDimensionTag(ctx,`r = ${r} cm`,(cx+rEnd.x)/2,top-23,'#2569a7',W,H);
+  // Altura identificada fora da lateral, sem atravessar a superfície do cilindro.
+  const hx=Math.min(W-47,right+24),hy1=top,hy2=bottom;
+  ctx.strokeStyle='#25805e';ctx.lineWidth=2.2;ctx.beginPath();ctx.moveTo(hx,hy1);ctx.lineTo(hx,hy2);ctx.moveTo(hx-5,hy1);ctx.lineTo(hx+5,hy1);ctx.moveTo(hx-5,hy2);ctx.lineTo(hx+5,hy2);ctx.stroke();
+  drawDimensionTag(ctx,`h = ${h} cm`,Math.min(W-48,hx+31),(hy1+hy2)/2,'#25805e',W,H);
+  ctx.fillStyle='#666';ctx.font='11px system-ui';ctx.textAlign='center';ctx.textBaseline='alphabetic';ctx.fillText('Raio (r) · altura (h)',W/2,H-7);
+ });
+}
+function updateVolumeSim(){
+ const l=+$('lenRange').value,w=+$('widRange').value,h=+$('heiRange').value;
+ $('lenVal').textContent=l+' cm';$('widVal').textContent=w+' cm';$('heiVal').textContent=h+' cm';
+ $('prismDimensions').textContent=`Comprimento: ${l} cm · Largura: ${w} cm · Altura: ${h} cm`;
+ $('prismOutput').textContent=`V = ${l} × ${w} × ${h} = ${l*w*h} cm³`;
+ drawPrismModel('prismModelCanvas',l,w,h);
+ const r=+$('radRange').value,ch=+$('cylHeiRange').value,v=3.14*r*r*ch;
+ $('radVal').textContent=r+' cm';$('cylHeiVal').textContent=ch+' cm';
+ $('cylinderDimensions').textContent=`Raio da base: ${r} cm · Altura: ${ch} cm`;
+ $('cylinderOutput').textContent=`V = 3,14 × ${r}² × ${ch} = ${fmt(v)} cm³`;
+ drawCylinderModel('cylinderModelCanvas',r,ch);
+}
+function initVisuals(){
+ drawCoordinateCanvas('coordCanvas');drawCoordinateCanvas('coordInteractive');drawDistance();drawMid();drawTrap();drawRegular();
+ drawPrismModel('cubeModelCanvas',5,5,5);drawPrismModel('prismStaticCanvas',10,4,3);drawCylinderModel('cylinderStaticCanvas',2,10);
+ ['ax','ay','bx','by'].forEach(id=>$(id).addEventListener('input',updateCoordSimulation));
+ ['lenRange','widRange','heiRange','radRange','cylHeiRange'].forEach(id=>$(id).addEventListener('input',updateVolumeSim));
+ updateCoordSimulation();updateVolumeSim();
+}
+
+function drawQuestionGraph(canvas,spec){
+ setupCanvas(canvas,(ctx,w,h)=>{
+  const byLabel=Object.fromEntries(spec.points.map(p=>[p.label,p]));
+  let extensionEnd=null;
+  if(spec.extend){const a=byLabel[spec.extend[0]],m=byLabel[spec.extend[1]];if(a&&m)extensionEnd={x:m.x+(m.x-a.x)*.72,y:m.y+(m.y-a.y)*.72};}
+  const xs=spec.points.map(p=>p.x),ys=spec.points.map(p=>p.y);
+  if(extensionEnd){xs.push(extensionEnd.x);ys.push(extensionEnd.y);}
+  const xmin=Math.min(-4,Math.floor(Math.min(...xs))-1),xmax=Math.max(5,Math.ceil(Math.max(...xs))+1);
+  const ymin=Math.min(-4,Math.floor(Math.min(...ys))-1),ymax=Math.max(5,Math.ceil(Math.max(...ys))+1);
+  const {X,Y}=axes(ctx,w,h,{xmin,xmax,ymin,ymax});
+  if(spec.polygon){
+   const pts=spec.polygon.map(k=>byLabel[k]).filter(Boolean);
+   if(pts.length>=3){ctx.beginPath();pts.forEach((p,i)=>i?ctx.lineTo(X(p.x),Y(p.y)):ctx.moveTo(X(p.x),Y(p.y)));ctx.closePath();ctx.fillStyle='rgba(245,130,32,.18)';ctx.fill();ctx.strokeStyle='#d46d18';ctx.lineWidth=2.8;ctx.stroke();}
+  }
+  (spec.segments||[]).forEach(pair=>{const a=byLabel[pair[0]],b=byLabel[pair[1]];if(!a||!b)return;ctx.strokeStyle='#2d6fb4';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(X(a.x),Y(a.y));ctx.lineTo(X(b.x),Y(b.y));ctx.stroke();});
+  if(spec.extend&&extensionEnd){
+   const m=byLabel[spec.extend[1]],ex=X(extensionEnd.x),ey=Y(extensionEnd.y),mx=X(m.x),my=Y(m.y);
+   ctx.save();ctx.setLineDash([6,4]);ctx.strokeStyle='#20936a';ctx.lineWidth=2.2;ctx.beginPath();ctx.moveTo(mx,my);ctx.lineTo(ex,ey);ctx.stroke();ctx.setLineDash([]);
+   const ang=Math.atan2(ey-my,ex-mx),sz=7;ctx.fillStyle='#20936a';ctx.beginPath();ctx.moveTo(ex,ey);ctx.lineTo(ex-sz*Math.cos(ang-.45),ey-sz*Math.sin(ang-.45));ctx.lineTo(ex-sz*Math.cos(ang+.45),ey-sz*Math.sin(ang+.45));ctx.closePath();ctx.fill();ctx.restore();
+  }
+  spec.points.forEach(p=>{
+   const px=X(p.x),py=Y(p.y),colors={A:'#f58220',B:'#2d6fb4',M:'#20936a',P:'#f58220',Q:'#2d6fb4',C:'#2d6fb4',D:'#20936a',E:'#2d6fb4',F:'#20936a',G:'#2d6fb4'};
+   ctx.beginPath();ctx.arc(px,py,5,0,Math.PI*2);ctx.fillStyle=colors[p.label]||'#f58220';ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.stroke();
+   ctx.font='bold 12px system-ui';ctx.textBaseline='alphabetic';
+   let tx=px+7,ty=py-6,align='left';
+   if(tx>w-55){tx=px-7;ty=py+17;align='right';}
+   else if(ty<17){ty=py+17;}
+   else if(py>h-34){ty=py-8;}
+   ctx.textAlign=align;ctx.fillStyle='#202124';ctx.fillText(p.label,tx,ty);
+  });
+  ctx.fillStyle='#555';ctx.font='11px system-ui';ctx.textAlign='right';ctx.fillText(spec.polygon?'Figura destacada na malha':'Segmento e pontos destacados',w-8,h-7);
+ });
+}
+
+function renderQuestions(){
+ const grid=$('questionGrid');grid.innerHTML='';
+ QUESTIONS.forEach((q,i)=>{
+  const card=document.createElement('article');card.className='question';card.id='question-'+(i+1);
+  const head=document.createElement('div');head.className='question-head';
+  const num=document.createElement('span');num.className='q-num';num.textContent='Questão '+(i+1);
+  head.append(num);card.append(head);
+  const text=document.createElement('p');text.className='q-text';text.textContent=q.text;card.append(text);
+  if(q.graph){
+   const visual=document.createElement('div');visual.className='question-graph-wrap';
+   const cap=document.createElement('div');cap.className='question-graph-caption';cap.textContent=q.graph.extend?'Plano cartesiano · a linha tracejada indica o prolongamento do segmento.':'Plano cartesiano · cada quadrícula representa 1 unidade.';
+   const cv=document.createElement('canvas');cv.className='question-coordinate-canvas';cv.width=620;cv.height=390;cv.setAttribute('role','img');cv.setAttribute('aria-label','Plano cartesiano com os pontos e a figura indicados no enunciado da questão '+(i+1)+'.');
+   visual.append(cv,cap);card.append(visual);drawQuestionGraph(cv,q.graph);
+  }
+  const opts=document.createElement('div');opts.className='options';
+  q.opts.forEach((o,j)=>{
+   const lab=document.createElement('label');lab.className='option';lab.htmlFor=`q${i}-${j}`;
+   const inp=document.createElement('input');inp.type='radio';inp.name='q'+i;inp.id=`q${i}-${j}`;inp.value=String(j);inp.checked=answers[i]===j;inp.disabled=finalized;
+   inp.addEventListener('change',()=>{if(finalized)return;answers[i]=j;updateProgress();});
+   const span=document.createElement('span');span.textContent=LETTERS[j]+') '+o;
+   lab.append(inp,span);if(answers[i]===j)lab.classList.add('selected');opts.append(lab);
+  });
+  card.append(opts);
+  if(finalized){
+   const ok=answers[i]===q.ans;card.classList.add(answers[i]===null?'blank':(ok?'correct':'incorrect'),'reviewed');
+   const fb=document.createElement('div');fb.className='q-feedback';
+   const strong=document.createElement('strong');strong.textContent=answers[i]===null?'Em branco':(ok?'Resposta correta':'Resposta incorreta');
+   const p=document.createElement('p');p.textContent=`Gabarito: ${LETTERS[q.ans]}) ${q.opts[q.ans]}`;
+   const ex=document.createElement('p');ex.textContent=q.explain;fb.append(strong,p,ex);card.append(fb);
+  }
+  grid.append(card);
+ });
+}
+function updateProgress(){
+ const count=answers.filter(a=>a!==null).length,blank=QUESTIONS.length-count;
+ $('quizCount').textContent=`${count} de ${QUESTIONS.length} respondidas`;
+ $('blankPreview').textContent=`${blank} em branco`;
+ $('progressFill').style.width=(count/QUESTIONS.length*100)+'%';
+ $('progressBar').setAttribute('aria-valuenow',String(count));
+ document.querySelectorAll('.option').forEach(l=>l.classList.remove('selected'));
+ answers.forEach((a,i)=>{if(a!==null){const inp=$(`q${i}-${a}`);if(inp)inp.closest('.option').classList.add('selected');}});
+}
+function getStats(){
+ let correct=0,wrong=0,blank=0;const per={};
+ CATEGORY_ORDER.forEach(k=>per[k]={total:0,correct:0,wrong:0,blank:0});
+ QUESTIONS.forEach((q,i)=>{const p=per[q.cat];p.total++;if(answers[i]===null){blank++;p.blank++;}else if(answers[i]===q.ans){correct++;p.correct++;}else{wrong++;p.wrong++;}});
+ return {correct,wrong,blank,per};
+}
+function drawPie(stats){
+ const c=$('pieChart'),ctx=c.getContext('2d');const w= c.width,h=c.height;ctx.clearRect(0,0,w,h);
+ const values=[stats.correct,stats.wrong,stats.blank],colors=['#20865a','#b95045','#a7a7a7'],labels=['Corretas','Incorretas','Em branco'];
+ const sum=values.reduce((a,b)=>a+b,0)||1;let angle=-Math.PI/2;const cx=w*.5,cy=h*.48,r=Math.min(w,h)*.32;
+ values.forEach((v,i)=>{if(!v)return;const next=angle+v/sum*Math.PI*2;ctx.beginPath();ctx.moveTo(cx,cy);ctx.arc(cx,cy,r,angle,next);ctx.closePath();ctx.fillStyle=colors[i];ctx.fill();angle=next;});
+ ctx.fillStyle='#222';ctx.font='bold 25px system-ui';ctx.textAlign='center';ctx.fillText(`${fmt(stats.correct/QUESTIONS.length*100,1)}%`,cx,cy+8);ctx.font='12px system-ui';ctx.fillStyle='#666';ctx.fillText('de acertos',cx,cy+28);
+ $('pieLegend').innerHTML='';labels.forEach((lab,i)=>{const row=document.createElement('div');const dot=document.createElement('i');dot.className='dot';dot.style.background=colors[i];const span=document.createElement('span');span.textContent=`${lab}: ${values[i]} (${fmt(values[i]/QUESTIONS.length*100,1)}%)`;row.append(dot,span);$('pieLegend').append(row);});
+}
+function renderBars(stats){
+ const el=$('contentBars');el.innerHTML='';CATEGORY_ORDER.forEach(k=>{const p=stats.per[k],answered=p.correct+p.wrong,pct=answered?Math.round(p.correct/answered*100):0;const row=document.createElement('div');row.className='bar-row';const label=document.createElement('span');label.textContent=CAT_NAMES[k]+(p.blank?` · ${p.blank} em branco`:'');const track=document.createElement('div');track.className='bar-track';const fill=document.createElement('div');fill.className='bar-fill '+(pct>=80?'good':pct>=60?'mid':'low');fill.style.width=pct+'%';track.append(fill);const value=document.createElement('strong');value.textContent=`${pct}%`;value.title=`${p.blank} questões em branco`;row.append(label,track,value);el.append(row);});
+}
+function renderStudyPlan(stats){
+ const list=$('studyPlan');list.innerHTML='';
+ const items=CATEGORY_ORDER.map(k=>{const p=stats.per[k],answered=p.correct+p.wrong,pct=answered?Math.round(p.correct/answered*100):0;const severity=(p.total-answered)*100 + (100-pct);return {k,p,pct,answered,severity};}).sort((a,b)=>b.severity-a.severity);
+ const strong=items.filter(x=>x.answered>0&&x.pct>=80&&x.p.blank===0);
+ const needs=items.filter(x=>x.answered===0||x.pct<80||x.p.blank>0);
+ if(strong.length){const box=document.createElement('div');box.className='strengths';box.innerHTML='<strong>Conteúdos de maior facilidade</strong><p class="small">'+strong.map(x=>`${CATEGORIES[x.k].name} (${x.pct}%)`).join(' · ')+'</p>';list.append(box);}
+ if(!needs.length){const box=document.createElement('div');box.className='plan-item';box.innerHTML='<h4>Desafio de aprofundamento</h4><p>Você demonstrou domínio em todos os conteúdos. Pratique questões integradas que combinem leitura do plano cartesiano, cálculo de perímetro/área e problemas de volume com conversão de unidades.</p><p><strong>Meta:</strong> resolver problemas com mais de uma etapa e justificar a escolha das fórmulas.</p>';list.append(box);return;}
+ needs.forEach((x,idx)=>{
+  const k=x.k,p=x.p,d=CATEGORIES[k],pct=x.pct;
+  const status=x.answered===0?'Sem respostas':(pct<60?'Prioridade de revisão':(pct<80?'Em desenvolvimento':'Bom domínio · revisar em caso de branco'));
+  const item=document.createElement('article');item.className='plan-item';
+  const h=document.createElement('h4');h.textContent=`${idx+1}. ${d.name}`;
+  const st=document.createElement('div');st.className='status';st.textContent=`${status} · ${x.answered?pct+'% de acertos nas respondidas':'0% — nenhuma respondida'} · ${p.blank} em branco`;
+  const p1=document.createElement('p');p1.innerHTML='<strong>O que retomar:</strong> '+d.tip;
+  const p2=document.createElement('p');p2.innerHTML='<strong>Parte da revisão:</strong> '+d.part;
+  const p3=document.createElement('p');p3.innerHTML='<strong>Prática recomendada:</strong> '+d.practice;
+  const p4=document.createElement('p');p4.innerHTML='<strong>Meta de aprendizagem:</strong> '+d.goal;
+  item.append(h,st,p1,p2,p3,p4);list.append(item);
+ });
+}
+function renderDiagnosis(stats){
+ const parts=[];
+ CATEGORY_ORDER.forEach(k=>{const p=stats.per[k],a=p.correct+p.wrong,pct=a?Math.round(p.correct/a*100):0;if(pct<60||p.blank>0||a===0)parts.push(`${CAT_NAMES[k]}: ${a?pct+'% de acertos nas respondidas':'sem respostas'}; ${p.blank} em branco.`);});
+ const msg=$('diagnosisText');
+ if(!parts.length){msg.innerHTML='<p>O resultado indica pelo menos 80% de acertos em todos os conteúdos avaliados, sem questões em branco. Mantenha a prática com problemas integrados e cálculos que envolvam mais de uma etapa.</p>';}
+ else{msg.innerHTML='<p>Os pontos que merecem atenção nesta tentativa são:</p><ul>'+parts.map(p=>'<li>'+p+'</li>').join('')+'</ul><p class="small muted">O percentual por conteúdo considera somente as questões respondidas. As questões em branco são mostradas separadamente e também entram na priorização do plano de estudo.</p>';}
+}
+function renderKey(){
+ const el=$('keyGrid');el.innerHTML='';QUESTIONS.forEach((q,i)=>{const item=document.createElement('article');item.className='key-item';const h=document.createElement('h4');h.textContent=`Questão ${i+1} · ${CAT_NAMES[q.cat]}`;const ans=document.createElement('p');ans.className='correct-text';ans.textContent=`${LETTERS[q.ans]}) ${q.opts[q.ans]}`;const result=document.createElement('p');if(answers[i]===null){result.textContent='Sua resposta: em branco.';}else if(answers[i]===q.ans){result.className='correct-text';result.textContent=`Sua resposta: ${LETTERS[answers[i]]} — correta.`;}else{result.className='wrong-text';result.textContent=`Sua resposta: ${LETTERS[answers[i]]} — incorreta.`;}const ex=document.createElement('p');ex.textContent=q.explain;item.append(h,ans,result,ex);el.append(item);});
+}
+function finalizeQuiz(){
+ if(finalized)return;const blank=answers.filter(x=>x===null).length;
+ if(blank>0&&!window.confirm(`Você deixou ${blank} questão(ões) em branco. Deseja finalizar mesmo assim?`))return;
+ finalized=true;const s=getStats();
+ $('correctCount').textContent=s.correct;$('wrongCount').textContent=s.wrong;$('blankCount').textContent=s.blank;$('overallPct').textContent=fmt(s.correct/QUESTIONS.length*100,1)+'%';
+ $('results').hidden=false;$('answerKey').hidden=false;
+ renderQuestions();updateProgress();drawPie(s);renderBars(s);renderDiagnosis(s);renderStudyPlan(s);renderKey();
+ $('finishBtn').disabled=true;$('finishBtn').textContent='Avaliação finalizada';
+ $('results').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function resetQuiz(){
+ if(!window.confirm('Deseja apagar as respostas e iniciar uma nova tentativa?'))return;
+ answers=Array(QUESTIONS.length).fill(null);finalized=false;
+ $('results').hidden=true;$('answerKey').hidden=true;$('finishBtn').disabled=false;$('finishBtn').textContent='Finalizar e corrigir';
+ renderQuestions();updateProgress();$('avaliacao').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function initQuiz(){renderQuestions();updateProgress();$('finishBtn').addEventListener('click',finalizeQuiz);$('resetBtn').addEventListener('click',resetQuiz);}
+
+document.addEventListener('DOMContentLoaded',()=>{initVisuals();initQuiz();});
+</script>
+</body>
+</html>
